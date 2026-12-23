@@ -1,0 +1,42 @@
+{
+  "id": "haghani",
+  "network": "tehran",
+  "fa": "شهید حقانی",
+  "en": "Shahid Haghani",
+  "aliases": [
+    "Haqqani"
+  ],
+  "lat": 35.7567416,
+  "lon": 51.4260776,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13202440569,
+      "lat": 35.7565972,
+      "lon": 51.426149,
+      "fa": "شمال شرقی",
+      "en": "Northeast",
+      "accessibility": null
+    },
+    {
+      "node": 13202440568,
+      "lat": 35.7561554,
+      "lon": 51.4259666,
+      "fa": "جنوب غربی",
+      "en": "Southwest",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7685418"
+  ],
+  "osmNodes": [
+    13381123738
+  ]
+}

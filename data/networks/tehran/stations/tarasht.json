@@ -1,0 +1,56 @@
+{
+  "id": "tarasht",
+  "network": "tehran",
+  "fa": "طرشت",
+  "en": "Tarasht",
+  "aliases": [],
+  "lat": 35.7160813,
+  "lon": 51.343575,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3086587330,
+      "lat": 35.7154635,
+      "lon": 51.3441425,
+      "fa": "آسانسور به سمت امام خمینی",
+      "en": "Lift towards Imam Khomeini",
+      "accessibility": null
+    },
+    {
+      "node": 4445587131,
+      "lat": 35.7159593,
+      "lon": 51.3434501,
+      "fa": "غربی",
+      "en": "west",
+      "accessibility": null
+    },
+    {
+      "node": 3086587328,
+      "lat": 35.7161944,
+      "lon": 51.343666,
+      "fa": "شرقی",
+      "en": "east",
+      "accessibility": null
+    },
+    {
+      "node": 3086587329,
+      "lat": 35.7163468,
+      "lon": 51.3435748,
+      "fa": "اسانسور به سمت صادقیه",
+      "en": "Lift towards Sadeghiyeh",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7664376"
+  ],
+  "osmNodes": [
+    2120217849
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ghaem",
+  "network": "tehran",
+  "fa": "قائم",
+  "en": "Ghaem",
+  "aliases": [
+    "Qaem",
+    "قائم"
+  ],
+  "lat": 35.7992391,
+  "lon": 51.5209106,
+  "status": "open",
+  "opened": null,
+  "accessibility": "limited",
+  "entrances": [
+    {
+      "node": 3972700019,
+      "lat": 35.7986543,
+      "lon": 51.5207032,
+      "fa": "شرقی",
+      "en": "East",
+      "accessibility": null
+    },
+    {
+      "node": 7061611731,
+      "lat": 35.7994362,
+      "lon": 51.5205534,
+      "fa": "غربی",
+      "en": "West",
+      "accessibility": "limited"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "area-7645623"
+  ],
+  "osmNodes": [
+    3778861797
+  ]
+}

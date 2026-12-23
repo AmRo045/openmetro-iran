@@ -1,0 +1,32 @@
+{
+  "id": "karaj",
+  "network": "tehran",
+  "fa": "کرج",
+  "en": "Karaj",
+  "aliases": [],
+  "lat": 35.7866527,
+  "lon": 51.0025233,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13202649561,
+      "lat": 35.7872709,
+      "lon": 51.0028414,
+      "fa": "کرج",
+      "en": "karaj",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-5",
+    "check-5",
+    "area-7643571"
+  ],
+  "osmNodes": [
+    14066056332
+  ]
+}

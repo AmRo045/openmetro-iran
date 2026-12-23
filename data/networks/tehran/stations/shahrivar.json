@@ -1,0 +1,37 @@
+{
+  "id": "shahrivar",
+  "network": "tehran",
+  "fa": "شهدای هفده شهریور",
+  "en": "Shohada-ye Hefdah-e Shahrivar",
+  "aliases": [
+    "۱۷ شهریور",
+    "17 Shahrivar"
+  ],
+  "lat": 35.6684881,
+  "lon": 51.4454775,
+  "status": "open",
+  "opened": "2022-06-11",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13207638758,
+      "lat": 35.6685845,
+      "lon": 51.4456098,
+      "fa": "شمال غربی",
+      "en": "northwest",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-14251983",
+    "area-19798578"
+  ],
+  "osmNodes": [
+    9817359618
+  ]
+}

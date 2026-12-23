@@ -1,0 +1,40 @@
+{
+  "id": "abdol-abad",
+  "network": "tehran",
+  "fa": "عبدل آباد",
+  "en": "Abdol Abad",
+  "aliases": [],
+  "lat": 35.6383716,
+  "lon": 51.3599477,
+  "status": "open",
+  "opened": null,
+  "accessibility": "no",
+  "entrances": [
+    {
+      "node": 4939470509,
+      "lat": 35.6385018,
+      "lon": 51.3592492,
+      "fa": "شمالی",
+      "en": "North",
+      "accessibility": "no"
+    },
+    {
+      "node": 4174126196,
+      "lat": 35.6380667,
+      "lon": 51.3601366,
+      "fa": "جنوبی",
+      "en": "South",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "area-7649047"
+  ],
+  "osmNodes": [
+    4453604919
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "sarsabz",
+  "network": "tehran",
+  "fa": "سرسبز",
+  "en": "Sarsabz",
+  "aliases": [],
+  "lat": 35.7357324,
+  "lon": 51.4947992,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4176980394,
+      "lat": 35.7363948,
+      "lon": 51.4947765,
+      "fa": "شرق به غرب",
+      "en": "east to west",
+      "accessibility": null
+    },
+    {
+      "node": 4165484096,
+      "lat": 35.7353574,
+      "lon": 51.4949607,
+      "fa": "غرب به شرق",
+      "en": "west to east",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7685425"
+  ],
+  "osmNodes": [
+    660628705
+  ]
+}

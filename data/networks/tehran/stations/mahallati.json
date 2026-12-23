@@ -1,0 +1,33 @@
+{
+  "id": "mahallati",
+  "network": "tehran",
+  "fa": "شهید محلاتی",
+  "en": "Shahid Mahallati",
+  "aliases": [],
+  "lat": 35.7974624,
+  "lon": 51.5084383,
+  "status": "open",
+  "opened": "2017-06-17",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 5358224529,
+      "lat": 35.7977912,
+      "lon": 51.5082156,
+      "fa": "شهید محلاتی",
+      "en": "Shahid Mahallati",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "history",
+    "area-7645622"
+  ],
+  "osmNodes": [
+    3778861792
+  ]
+}

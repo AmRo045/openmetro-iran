@@ -1,0 +1,48 @@
+{
+  "id": "sabalan",
+  "network": "tehran",
+  "fa": "سبلان",
+  "en": "Sabalan",
+  "aliases": [],
+  "lat": 35.7183562,
+  "lon": 51.4644303,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 2299605800,
+      "lat": 35.7181762,
+      "lon": 51.4646061,
+      "fa": "سبلان جنوبی",
+      "en": "south sabalan",
+      "accessibility": null
+    },
+    {
+      "node": 2299605804,
+      "lat": 35.7188082,
+      "lon": 51.4642413,
+      "fa": "سبلان شمالی",
+      "en": "north sabalan",
+      "accessibility": null
+    },
+    {
+      "node": 5669676071,
+      "lat": 35.718787,
+      "lon": 51.46444,
+      "fa": "شهید مدنی شمالی",
+      "en": "north shahid madani",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7685420"
+  ],
+  "osmNodes": [
+    660628364
+  ]
+}

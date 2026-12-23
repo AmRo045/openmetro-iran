@@ -1,0 +1,41 @@
+{
+  "id": "kan",
+  "network": "tehran",
+  "fa": "شهدای کن",
+  "en": "Shohada-ye Kan",
+  "aliases": [],
+  "lat": 35.7632103,
+  "lon": 51.2839432,
+  "status": "open",
+  "opened": "2024-03-16",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 11468172630,
+      "lat": 35.7633075,
+      "lon": 51.2838086,
+      "fa": "غربی",
+      "en": "Western",
+      "accessibility": null
+    },
+    {
+      "node": 11932470420,
+      "lat": 35.7634208,
+      "lon": 51.2842503,
+      "fa": "شرقی",
+      "en": "Eastern",
+      "accessibility": "no"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-17352773"
+  ],
+  "osmNodes": [
+    10761286147
+  ]
+}

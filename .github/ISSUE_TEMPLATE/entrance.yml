@@ -1,0 +1,24 @@
+name: "Station entrance / ورودی"
+description: "Include the station ID, entrance label, entrance coordinates and observation date."
+title: "[entrance] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: "Context / مشخصات"
+      description: "Include the station ID, entrance label, entrance coordinates and observation date."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "Requested change / پیشنهاد"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence / منبع"
+      description: "Evidence URL, publication date and reusable source attribution. Remove personal details and private locations."
+    validations:
+      required: true

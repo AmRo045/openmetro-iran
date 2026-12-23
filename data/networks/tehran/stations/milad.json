@@ -1,0 +1,43 @@
+{
+  "id": "milad",
+  "network": "tehran",
+  "fa": "برج میلاد تهران",
+  "en": "Borj-e Milad-e Tehran",
+  "aliases": [
+    "Milad Tower"
+  ],
+  "lat": 35.7473442,
+  "lon": 51.3785601,
+  "status": "open",
+  "opened": "2020-11-16",
+  "accessibility": "yes",
+  "entrances": [
+    {
+      "node": 4532784208,
+      "lat": 35.7477395,
+      "lon": 51.3782405,
+      "fa": "شمال غربی",
+      "en": "northwest",
+      "accessibility": "yes"
+    },
+    {
+      "node": 11491058642,
+      "lat": 35.7468094,
+      "lon": 51.3788599,
+      "fa": "جنوب شرقی",
+      "en": "southeast",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-11942360"
+  ],
+  "osmNodes": [
+    3784648884
+  ]
+}

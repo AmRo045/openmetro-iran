@@ -1,0 +1,40 @@
+{
+  "id": "besat",
+  "network": "tehran",
+  "fa": "بعثت",
+  "en": "Be'sat",
+  "aliases": [],
+  "lat": 35.6448426,
+  "lon": 51.444637,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229714562,
+      "lat": 35.6454376,
+      "lon": 51.4453375,
+      "fa": "بعثت غرب",
+      "en": "Be'sat West",
+      "accessibility": null
+    },
+    {
+      "node": 6388937499,
+      "lat": 35.644751,
+      "lon": 51.4441738,
+      "fa": "بعثت شرق",
+      "en": "Be'sat East",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-9468293"
+  ],
+  "osmNodes": [
+    5930756414
+  ]
+}

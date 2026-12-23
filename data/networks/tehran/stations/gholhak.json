@@ -1,0 +1,43 @@
+{
+  "id": "gholhak",
+  "network": "tehran",
+  "fa": "قلهک",
+  "en": "Gholhak",
+  "aliases": [
+    "Qolhak"
+  ],
+  "lat": 35.7728682,
+  "lon": 51.4380719,
+  "status": "open",
+  "opened": "2009-05-31",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13198453622,
+      "lat": 35.7727527,
+      "lon": 51.4379548,
+      "fa": "شمال غربی",
+      "en": "Northwest",
+      "accessibility": null
+    },
+    {
+      "node": 13198453623,
+      "lat": 35.7728311,
+      "lon": 51.43851,
+      "fa": "شمال شرقی",
+      "en": "Northeast",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "history",
+    "area-7685407"
+  ],
+  "osmNodes": [
+    13381123763
+  ]
+}

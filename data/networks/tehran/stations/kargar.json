@@ -1,0 +1,32 @@
+{
+  "id": "kargar",
+  "network": "tehran",
+  "fa": "کارگر",
+  "en": "Kargar",
+  "aliases": [],
+  "lat": 35.7144491,
+  "lon": 51.3893823,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229413414,
+      "lat": 35.7149027,
+      "lon": 51.3895369,
+      "fa": "کارگر",
+      "en": "Kargar",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-15633847"
+  ],
+  "osmNodes": [
+    3853324374
+  ]
+}

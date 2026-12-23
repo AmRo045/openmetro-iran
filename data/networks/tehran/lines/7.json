@@ -1,0 +1,43 @@
+{
+  "id": "7",
+  "number": 7,
+  "fa": "خط ۷",
+  "en": "Line 7",
+  "color": "#8739c4",
+  "referenceColor": "#6A00FF",
+  "status": "open",
+  "services": [
+    {
+      "id": "7",
+      "status": "open",
+      "stations": [
+        "ketab",
+        "dadman",
+        "sanat",
+        "milad",
+        "goftegou",
+        "modarres",
+        "salamat",
+        "towhid",
+        "navvab",
+        "roudaki",
+        "komeyl",
+        "beryanak",
+        "helal",
+        "mahdiyeh",
+        "mohammadiyeh",
+        "molavi",
+        "ghiyam",
+        "shahrivar",
+        "doulab",
+        "ahang",
+        "basij",
+        "takhti"
+      ]
+    }
+  ],
+  "sources": [
+    "check-7",
+    "osm-7"
+  ]
+}

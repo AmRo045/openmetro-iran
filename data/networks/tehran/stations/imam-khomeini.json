@@ -1,0 +1,62 @@
+{
+  "id": "imam-khomeini",
+  "network": "tehran",
+  "fa": "امام خمینی",
+  "en": "Imam Khomeini",
+  "aliases": [
+    "Imam Khomeini"
+  ],
+  "lat": 35.6858947,
+  "lon": 51.4210334,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3428577592,
+      "lat": 35.6854361,
+      "lon": 51.4204189,
+      "fa": "باب همایون",
+      "en": "Bab Homayun",
+      "accessibility": null
+    },
+    {
+      "node": 3428644793,
+      "lat": 35.6861201,
+      "lon": 51.4202901,
+      "fa": "سپه",
+      "en": "Sepah",
+      "accessibility": null
+    },
+    {
+      "node": 3428644794,
+      "lat": 35.6865177,
+      "lon": 51.4210492,
+      "fa": "فردوسی",
+      "en": "Ferdosi",
+      "accessibility": null
+    },
+    {
+      "node": 4167271189,
+      "lat": 35.6847788,
+      "lon": 51.4184668,
+      "fa": "خیام",
+      "en": "Khayyam",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "osm-2",
+    "check-2",
+    "area-7677588",
+    "area-7677589"
+  ],
+  "osmNodes": [
+    13380785609,
+    5186262280
+  ]
+}

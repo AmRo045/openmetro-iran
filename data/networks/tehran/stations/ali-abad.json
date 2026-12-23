@@ -1,0 +1,40 @@
+{
+  "id": "ali-abad",
+  "network": "tehran",
+  "fa": "علی‌آباد",
+  "en": "Ali Abad",
+  "aliases": [],
+  "lat": 35.629603,
+  "lon": 51.4156928,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4431077574,
+      "lat": 35.6296993,
+      "lon": 51.4162155,
+      "fa": "علی آباد",
+      "en": "Shahid Dastvareh",
+      "accessibility": null
+    },
+    {
+      "node": 3689254138,
+      "lat": 35.629643,
+      "lon": 51.4182677,
+      "fa": "دستواره",
+      "en": "Dastvareh",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7673382"
+  ],
+  "osmNodes": [
+    13380418899
+  ]
+}

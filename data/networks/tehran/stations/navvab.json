@@ -1,0 +1,60 @@
+{
+  "id": "navvab",
+  "network": "tehran",
+  "fa": "شهید نواب صفوی",
+  "en": "Shahid Navvab-e Safavi",
+  "aliases": [],
+  "lat": 35.6948792,
+  "lon": 51.3787887,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13200364130,
+      "lat": 35.6949486,
+      "lon": 51.3790803,
+      "fa": "شمال شرقی",
+      "en": "northeast",
+      "accessibility": null
+    },
+    {
+      "node": 654080987,
+      "lat": 35.6949443,
+      "lon": 51.3784013,
+      "fa": "جنوب غربی",
+      "en": "southwest",
+      "accessibility": null
+    },
+    {
+      "node": 4293293322,
+      "lat": 35.6946832,
+      "lon": 51.3791914,
+      "fa": "جنوب شرقی",
+      "en": "southeast",
+      "accessibility": null
+    },
+    {
+      "node": 13200364129,
+      "lat": 35.6940904,
+      "lon": 51.3803262,
+      "fa": "دامپزشکی",
+      "en": "Veterinary",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "osm-7",
+    "check-7",
+    "area-7649029",
+    "area-7649030"
+  ],
+  "osmNodes": [
+    4452329924,
+    3784648880
+  ]
+}

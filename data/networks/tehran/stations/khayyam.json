@@ -1,0 +1,32 @@
+{
+  "id": "khayyam",
+  "network": "tehran",
+  "fa": "خیام",
+  "en": "Khayyam",
+  "aliases": [],
+  "lat": 35.6731431,
+  "lon": 51.4165574,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3417716479,
+      "lat": 35.6731535,
+      "lon": 51.4167573,
+      "fa": "خیام",
+      "en": "Khayyam",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7645336"
+  ],
+  "osmNodes": [
+    13380779580
+  ]
+}

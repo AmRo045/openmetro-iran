@@ -1,0 +1,40 @@
+{
+  "id": "roudaki",
+  "network": "tehran",
+  "fa": "رودکی",
+  "en": "Roudaki",
+  "aliases": [],
+  "lat": 35.687753,
+  "lon": 51.3794785,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13207435369,
+      "lat": 35.6876324,
+      "lon": 51.3799439,
+      "fa": "شرقی",
+      "en": "east",
+      "accessibility": null
+    },
+    {
+      "node": 4781215605,
+      "lat": 35.6876359,
+      "lon": 51.3790994,
+      "fa": "غربی",
+      "en": "west",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "area-7649031"
+  ],
+  "osmNodes": [
+    3784648879
+  ]
+}

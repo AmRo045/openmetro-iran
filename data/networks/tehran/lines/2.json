@@ -1,0 +1,43 @@
+{
+  "id": "2",
+  "number": 2,
+  "fa": "خط ۲",
+  "en": "Line 2",
+  "color": "#1855ae",
+  "referenceColor": "#003380",
+  "status": "open",
+  "services": [
+    {
+      "id": "2",
+      "status": "open",
+      "stations": [
+        "sadeghiyeh",
+        "tarasht",
+        "sharif",
+        "shademan",
+        "navvab",
+        "horr",
+        "imam-ali",
+        "hassan-abad",
+        "imam-khomeini",
+        "mellat",
+        "baharestan",
+        "shemiran",
+        "imam-hossein",
+        "madani",
+        "sabalan",
+        "fadak",
+        "janbazan",
+        "sarsabz",
+        "elm-o-sanat",
+        "bagheri",
+        "tehranpars",
+        "farhangsara"
+      ]
+    }
+  ],
+  "sources": [
+    "check-2",
+    "osm-2"
+  ]
+}

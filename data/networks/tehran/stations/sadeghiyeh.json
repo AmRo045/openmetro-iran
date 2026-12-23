@@ -1,0 +1,79 @@
+{
+  "id": "sadeghiyeh",
+  "network": "tehran",
+  "fa": "صادقیه",
+  "en": "Sadeghiyeh",
+  "aliases": [
+    "تهران صادقیه",
+    "Sadeghieh"
+  ],
+  "lat": 35.7177807,
+  "lon": 51.3311732,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 6581263862,
+      "lat": 35.7181154,
+      "lon": 51.3311153,
+      "fa": "فروشگاه شهروند",
+      "en": "shahrvand Store",
+      "accessibility": null
+    },
+    {
+      "node": 6814313950,
+      "lat": 35.7172002,
+      "lon": 51.3302817,
+      "fa": "پایانه اتوبوس رانی",
+      "en": "bus station",
+      "accessibility": null
+    },
+    {
+      "node": 6746468335,
+      "lat": 35.7179571,
+      "lon": 51.3301786,
+      "fa": "پایانه تاکسی",
+      "en": "taxi station",
+      "accessibility": "no"
+    },
+    {
+      "node": 14040974369,
+      "lat": 35.7172367,
+      "lon": 51.3312928,
+      "fa": null,
+      "en": null,
+      "accessibility": null
+    },
+    {
+      "node": 14040974370,
+      "lat": 35.7172449,
+      "lon": 51.3313667,
+      "fa": null,
+      "en": null,
+      "accessibility": null
+    },
+    {
+      "node": 4583016720,
+      "lat": 35.7172669,
+      "lon": 51.3313192,
+      "fa": null,
+      "en": null,
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "osm-5",
+    "check-5",
+    "area-7643579",
+    "area-7643580"
+  ],
+  "osmNodes": [
+    4453643066,
+    14058433945
+  ]
+}

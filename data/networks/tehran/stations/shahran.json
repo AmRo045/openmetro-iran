@@ -1,0 +1,40 @@
+{
+  "id": "shahran",
+  "network": "tehran",
+  "fa": "شهران",
+  "en": "Shahran",
+  "aliases": [],
+  "lat": 35.753978,
+  "lon": 51.2874715,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 11263536544,
+      "lat": 35.7539289,
+      "lon": 51.2882073,
+      "fa": "همت غرب",
+      "en": "Hemmat West",
+      "accessibility": null
+    },
+    {
+      "node": 11342897748,
+      "lat": 35.7531559,
+      "lon": 51.2876773,
+      "fa": "همت شرق",
+      "en": "Hemmat East",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-16492077"
+  ],
+  "osmNodes": [
+    3853324358
+  ]
+}

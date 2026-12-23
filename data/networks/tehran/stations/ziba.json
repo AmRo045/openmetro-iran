@@ -1,0 +1,32 @@
+{
+  "id": "ziba",
+  "network": "tehran",
+  "fa": "شهر زیبا",
+  "en": "Shahr-e Ziba",
+  "aliases": [],
+  "lat": 35.7456674,
+  "lon": 51.2947466,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 11263536541,
+      "lat": 35.7459092,
+      "lon": 51.2942485,
+      "fa": "شهر زیبا",
+      "en": "Shahr-e Ziba",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-16492076"
+  ],
+  "osmNodes": [
+    11263536540
+  ]
+}

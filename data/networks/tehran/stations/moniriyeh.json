@@ -1,0 +1,40 @@
+{
+  "id": "moniriyeh",
+  "network": "tehran",
+  "fa": "منیریه",
+  "en": "Moniriyeh",
+  "aliases": [],
+  "lat": 35.6811307,
+  "lon": 51.401641,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 5892238817,
+      "lat": 35.6810729,
+      "lon": 51.4013351,
+      "fa": "غربی",
+      "en": "West",
+      "accessibility": null
+    },
+    {
+      "node": 12995663159,
+      "lat": 35.6811677,
+      "lon": 51.4018202,
+      "fa": "شرقی",
+      "en": "East",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "area-9588054"
+  ],
+  "osmNodes": [
+    3649760926
+  ]
+}

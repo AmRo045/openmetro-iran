@@ -1,0 +1,62 @@
+{
+  "id": "1",
+  "number": 1,
+  "fa": "خط ۱",
+  "en": "Line 1",
+  "color": "#e73339",
+  "referenceColor": "#FF0F04",
+  "status": "open",
+  "services": [
+    {
+      "id": "1",
+      "status": "open",
+      "stations": [
+        "tajrish",
+        "gheytariyeh",
+        "sadr",
+        "gholhak",
+        "shariati",
+        "mirdamad",
+        "haghani",
+        "hemmat",
+        "mosalla",
+        "beheshti",
+        "mofatteh",
+        "haft-tir",
+        "taleghani",
+        "dowlat",
+        "sadi",
+        "imam-khomeini",
+        "khordad",
+        "khayyam",
+        "mohammadiyeh",
+        "shoush",
+        "south-terminal",
+        "bokharaei",
+        "ali-abad",
+        "javanmard",
+        "rey",
+        "palayeshgah",
+        "shahed",
+        "haram",
+        "kahrizak"
+      ]
+    },
+    {
+      "id": "1a",
+      "status": "open",
+      "stations": [
+        "shahed",
+        "aftab",
+        "ika",
+        "parand"
+      ],
+      "branchOf": "1"
+    }
+  ],
+  "sources": [
+    "check-1",
+    "osm-1",
+    "osm-1a"
+  ]
+}

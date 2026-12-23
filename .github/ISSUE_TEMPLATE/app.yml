@@ -1,0 +1,24 @@
+name: "Application issue / مشکل برنامه"
+description: "Give reproduction steps, browser, device, language, expected and actual behavior."
+title: "[app] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: "Context / مشخصات"
+      description: "Give reproduction steps, browser, device, language, expected and actual behavior."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "Requested change / پیشنهاد"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence / منبع"
+      description: "Steps or a redacted screenshot. Remove personal details and private locations."
+    validations:
+      required: true

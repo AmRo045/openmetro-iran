@@ -1,0 +1,46 @@
+{
+  "id": "3",
+  "number": 3,
+  "fa": "خط ۳",
+  "en": "Line 3",
+  "color": "#00a6cf",
+  "referenceColor": "#00aad4",
+  "status": "open",
+  "services": [
+    {
+      "id": "3",
+      "status": "open",
+      "stations": [
+        "ghaem",
+        "mahallati",
+        "aghdasiyeh",
+        "nobonyad",
+        "hossein-abad",
+        "heravi",
+        "zeynoddin",
+        "ansari",
+        "sayyad",
+        "ghodousi",
+        "sohrevardi",
+        "beheshti",
+        "mirza-shirazi",
+        "jahad",
+        "vali-asr",
+        "teatr",
+        "moniriyeh",
+        "mahdiyeh",
+        "rah-ahan",
+        "javadiyeh",
+        "zamzam",
+        "shahrak-shariati",
+        "abdol-abad",
+        "nemat-abad",
+        "azadegan"
+      ]
+    }
+  ],
+  "sources": [
+    "check-3",
+    "osm-3"
+  ]
+}

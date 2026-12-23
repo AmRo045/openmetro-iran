@@ -1,0 +1,32 @@
+{
+  "id": "taleghani",
+  "network": "tehran",
+  "fa": "آیت‌الله طالقانی",
+  "en": "Ayatollah Taleghani",
+  "aliases": [],
+  "lat": 35.7071117,
+  "lon": 51.4255402,
+  "status": "open",
+  "opened": null,
+  "accessibility": "no",
+  "entrances": [
+    {
+      "node": 13202387905,
+      "lat": 35.7071462,
+      "lon": 51.4254141,
+      "fa": "طالقانی",
+      "en": "Taleqani",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7685409"
+  ],
+  "osmNodes": [
+    13380785627
+  ]
+}

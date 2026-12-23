@@ -1,0 +1,33 @@
+{
+  "id": "ghodousi",
+  "network": "tehran",
+  "fa": "شهید قدوسی",
+  "en": "Shahid Ghodousi",
+  "aliases": [],
+  "lat": 35.7313051,
+  "lon": 51.4447367,
+  "status": "open",
+  "opened": "2016-09-14",
+  "accessibility": "no",
+  "entrances": [
+    {
+      "node": 5538633456,
+      "lat": 35.7316091,
+      "lon": 51.4444404,
+      "fa": "شهید قدوسی",
+      "en": "Shahid Ghoddoosi",
+      "accessibility": "yes"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "history",
+    "area-7685457"
+  ],
+  "osmNodes": [
+    12457390952
+  ]
+}

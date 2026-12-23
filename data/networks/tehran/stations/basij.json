@@ -1,0 +1,40 @@
+{
+  "id": "basij",
+  "network": "tehran",
+  "fa": "بسیج",
+  "en": "Basij",
+  "aliases": [],
+  "lat": 35.6665217,
+  "lon": 51.4900951,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 5183499958,
+      "lat": 35.6665645,
+      "lon": 51.4899239,
+      "fa": "بسیج",
+      "en": "Basij",
+      "accessibility": null
+    },
+    {
+      "node": 8479037611,
+      "lat": 35.6674121,
+      "lon": 51.4895605,
+      "fa": "پارک بسیج",
+      "en": "Basij park",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "area-7673356"
+  ],
+  "osmNodes": [
+    3784648870
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "moein",
+  "network": "tehran",
+  "fa": "استاد معین",
+  "en": "Ostad Moein",
+  "aliases": [],
+  "lat": 35.7001565,
+  "lon": 51.3447089,
+  "status": "open",
+  "opened": "2011-11-05",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 12167907213,
+      "lat": 35.700169,
+      "lon": 51.3446707,
+      "fa": "استاد معین",
+      "en": "Ostad Moein",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4",
+    "check-4",
+    "history",
+    "area-7685450"
+  ],
+  "osmNodes": [
+    2169732984
+  ]
+}

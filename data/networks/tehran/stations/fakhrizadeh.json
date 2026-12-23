@@ -1,0 +1,36 @@
+{
+  "id": "fakhrizadeh",
+  "network": "tehran",
+  "fa": "شهید فخری زاده",
+  "en": "Shahid Fakhrizadeh",
+  "aliases": [
+    "ماموت",
+    "Mammut"
+  ],
+  "lat": 35.917562,
+  "lon": 50.7910923,
+  "status": "open",
+  "opened": "2023-09-23",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13275380467,
+      "lat": 35.917937,
+      "lon": 50.7912004,
+      "fa": "شهید فخری زاده",
+      "en": "Shahid Fakhrizadeh",
+      "accessibility": null
+    }
+  ],
+  "verification": "review",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-5",
+    "check-5",
+    "history",
+    "area-17353953"
+  ],
+  "osmNodes": [
+    11737927452
+  ]
+}

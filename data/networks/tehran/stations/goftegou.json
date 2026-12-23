@@ -1,0 +1,33 @@
+{
+  "id": "goftegou",
+  "network": "tehran",
+  "fa": "بوستان گفتگو",
+  "en": "Boostan-e Goftegou",
+  "aliases": [],
+  "lat": 35.7319896,
+  "lon": 51.3830545,
+  "status": "open",
+  "opened": "2022-03-16",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 9025939361,
+      "lat": 35.7326789,
+      "lon": 51.3827152,
+      "fa": "نمایشگاه شهرداری تهران",
+      "en": "Tehran Municipality Exhibition",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-13169327"
+  ],
+  "osmNodes": [
+    3784648883
+  ]
+}

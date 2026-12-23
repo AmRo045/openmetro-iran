@@ -1,0 +1,52 @@
+{
+  "id": "4",
+  "number": 4,
+  "fa": "خط ۴",
+  "en": "Line 4",
+  "color": "#f4bd04",
+  "referenceColor": "yellow",
+  "status": "open",
+  "services": [
+    {
+      "id": "4",
+      "status": "open",
+      "stations": [
+        "jafari",
+        "eram",
+        "ekbatan",
+        "bimeh",
+        "azadi",
+        "moein",
+        "habibollah",
+        "shademan",
+        "towhid",
+        "enghelab",
+        "teatr",
+        "ferdowsi",
+        "dowlat",
+        "shemiran",
+        "shohada",
+        "sina",
+        "pirouzi",
+        "nabard",
+        "havayi",
+        "kolahdooz"
+      ]
+    },
+    {
+      "id": "4a",
+      "status": "open",
+      "stations": [
+        "bimeh",
+        "mehrabad-12",
+        "mehrabad-46"
+      ],
+      "branchOf": "4"
+    }
+  ],
+  "sources": [
+    "check-4",
+    "osm-4",
+    "osm-4a"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "molavi",
+  "network": "tehran",
+  "fa": "مولوی",
+  "en": "Mowlavi",
+  "aliases": [],
+  "lat": 35.6692573,
+  "lon": 51.4288083,
+  "status": "open",
+  "opened": "2019-12-23",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 9025939364,
+      "lat": 35.6681189,
+      "lon": 51.4271771,
+      "fa": "آتش نشانی",
+      "en": "Atash neshani",
+      "accessibility": null
+    },
+    {
+      "node": 9921520766,
+      "lat": 35.6693381,
+      "lon": 51.4276163,
+      "fa": "حضرتی",
+      "en": "Hazrati",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-13343890"
+  ],
+  "osmNodes": [
+    3784648875
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "dowlat",
+  "network": "tehran",
+  "fa": "دروازه دولت",
+  "en": "Darvazeh Dowlat",
+  "aliases": [
+    "Darvazeh Dolat"
+  ],
+  "lat": 35.7016831,
+  "lon": 51.4260811,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13202636300,
+      "lat": 35.7018677,
+      "lon": 51.4264467,
+      "fa": "شمال شرقی",
+      "en": "Northeast",
+      "accessibility": null
+    },
+    {
+      "node": 4219248422,
+      "lat": 35.7014676,
+      "lon": 51.4257538,
+      "fa": "جنوبی",
+      "en": "Southern",
+      "accessibility": null
+    },
+    {
+      "node": 4219248423,
+      "lat": 35.7018488,
+      "lon": 51.4257319,
+      "fa": "شمال غربی",
+      "en": "Northwest",
+      "accessibility": "no"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "osm-4",
+    "check-4",
+    "area-7679928",
+    "area-7679929"
+  ],
+  "osmNodes": [
+    13380785623,
+    5188247276
+  ]
+}

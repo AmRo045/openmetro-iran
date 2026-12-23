@@ -1,0 +1,38 @@
+{
+  "id": "modarres",
+  "network": "tehran",
+  "fa": "دانشگاه تربیت مدرس",
+  "en": "Daneshgah-e Tarbiat Modarres",
+  "aliases": [
+    "Tarbiat Modares"
+  ],
+  "lat": 35.7249336,
+  "lon": 51.3813794,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 6417374273,
+      "lat": 35.724243,
+      "lon": 51.3813451,
+      "fa": "جنوب شرقی",
+      "en": "southeast",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "osm-7",
+    "check-7",
+    "area-7682678",
+    "area-12818897"
+  ],
+  "osmNodes": [
+    3784648882,
+    5190423569
+  ]
+}

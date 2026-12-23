@@ -1,0 +1,32 @@
+{
+  "id": "beryanak",
+  "network": "tehran",
+  "fa": "بریانک",
+  "en": "Beryanak",
+  "aliases": [],
+  "lat": 35.673067,
+  "lon": 51.3808527,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 5156504221,
+      "lat": 35.6732062,
+      "lon": 51.3808062,
+      "fa": null,
+      "en": null,
+      "accessibility": "yes"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "area-7682680"
+  ],
+  "osmNodes": [
+    4981028494
+  ]
+}

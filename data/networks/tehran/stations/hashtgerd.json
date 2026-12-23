@@ -1,0 +1,37 @@
+{
+  "id": "hashtgerd",
+  "network": "tehran",
+  "fa": "شهید سپهبد قاسم سلیمانی",
+  "en": "Shahid Qasem Soleimani",
+  "aliases": [
+    "هشتگرد",
+    "Hashtgerd",
+    "مهستان"
+  ],
+  "lat": 35.9587253,
+  "lon": 50.7190669,
+  "status": "open",
+  "opened": "2019-12-31",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13275458667,
+      "lat": 35.9593719,
+      "lon": 50.7198791,
+      "fa": "شهید قاسم سلیمانی",
+      "en": "Shahid Qasem Soleimani",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-5",
+    "check-5",
+    "history",
+    "area-11697864"
+  ],
+  "osmNodes": [
+    7954477623
+  ]
+}

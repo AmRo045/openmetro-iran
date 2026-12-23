@@ -1,0 +1,48 @@
+{
+  "id": "mirdamad",
+  "network": "tehran",
+  "fa": "میرداماد",
+  "en": "Mirdamad",
+  "aliases": [],
+  "lat": 35.7601274,
+  "lon": 51.4339607,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 7061650895,
+      "lat": 35.7596456,
+      "lon": 51.4337264,
+      "fa": "جنوبی",
+      "en": "Southern",
+      "accessibility": null
+    },
+    {
+      "node": 7061650894,
+      "lat": 35.7600722,
+      "lon": 51.4337264,
+      "fa": "شمالی",
+      "en": "Northern",
+      "accessibility": null
+    },
+    {
+      "node": 7061650896,
+      "lat": 35.7594192,
+      "lon": 51.4345311,
+      "fa": "جنوب شرقی",
+      "en": "Southeast",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7685417"
+  ],
+  "osmNodes": [
+    13381123744
+  ]
+}

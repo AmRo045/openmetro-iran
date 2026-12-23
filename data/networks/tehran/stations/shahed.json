@@ -1,0 +1,34 @@
+{
+  "id": "shahed",
+  "network": "tehran",
+  "fa": "شاهد - باقرشهر",
+  "en": "Shahed - Bagher Shahr",
+  "aliases": [],
+  "lat": 35.5473928,
+  "lon": 51.3827174,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4560783437,
+      "lat": 35.5470471,
+      "lon": 51.3825252,
+      "fa": "شاهد - باقرشهر",
+      "en": "Shahed- Bagher Shahr",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "osm-1a",
+    "area-7645340"
+  ],
+  "osmNodes": [
+    13203213003,
+    5162855460
+  ]
+}

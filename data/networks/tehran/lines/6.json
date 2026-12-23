@@ -1,0 +1,47 @@
+{
+  "id": "6",
+  "number": 6,
+  "fa": "خط ۶",
+  "en": "Line 6",
+  "color": "#ed569b",
+  "referenceColor": "#FF5599",
+  "status": "open",
+  "services": [
+    {
+      "id": "6",
+      "status": "open",
+      "stations": [
+        "kouhsar",
+        "kan",
+        "shahran",
+        "ziba",
+        "kashani",
+        "sattari",
+        "ashrafi",
+        "yadegar",
+        "marzdaran",
+        "azmayesh",
+        "modarres",
+        "kargar",
+        "laleh",
+        "vali-asr",
+        "maryam",
+        "haft-tir",
+        "bahar",
+        "sarbaz",
+        "imam-hossein",
+        "shohada",
+        "amirkabir",
+        "khorasan",
+        "rezaei",
+        "besat",
+        "kianshahr",
+        "dowlat-abad"
+      ]
+    }
+  ],
+  "sources": [
+    "check-6",
+    "osm-6"
+  ]
+}

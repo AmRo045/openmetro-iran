@@ -1,0 +1,40 @@
+{
+  "id": "horr",
+  "network": "tehran",
+  "fa": "میدان حر",
+  "en": "Meydan-e Horr",
+  "aliases": [],
+  "lat": 35.6908759,
+  "lon": 51.3883603,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4853415470,
+      "lat": 35.690977,
+      "lon": 51.3885577,
+      "fa": "دانشگاه جنگ شمالی",
+      "en": "north University of War",
+      "accessibility": null
+    },
+    {
+      "node": 4853415469,
+      "lat": 35.6906199,
+      "lon": 51.3886267,
+      "fa": "دانشگاه جنگ جنوبی",
+      "en": "south University of War",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7685405"
+  ],
+  "osmNodes": [
+    654082162
+  ]
+}

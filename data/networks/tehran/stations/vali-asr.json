@@ -1,0 +1,64 @@
+{
+  "id": "vali-asr",
+  "network": "tehran",
+  "fa": "میدان حضرت ولی‌عصر",
+  "en": "Meydan-e Vali Asr",
+  "aliases": [
+    "Valiasr",
+    "Vali Asr",
+    "ولیعصر"
+  ],
+  "lat": 35.7115271,
+  "lon": 51.4070196,
+  "status": "open",
+  "opened": null,
+  "accessibility": "limited",
+  "entrances": [
+    {
+      "node": 5078343294,
+      "lat": 35.7122344,
+      "lon": 51.4068506,
+      "fa": "کشاورز",
+      "en": "Keshavarz",
+      "accessibility": null
+    },
+    {
+      "node": 4174121393,
+      "lat": 35.7122136,
+      "lon": 51.4080607,
+      "fa": "شاهد",
+      "en": "Shahed",
+      "accessibility": null
+    },
+    {
+      "node": 4780665323,
+      "lat": 35.7112114,
+      "lon": 51.407454,
+      "fa": "شهدای سازش",
+      "en": "Shohada-ye Sazesh",
+      "accessibility": "no"
+    },
+    {
+      "node": 5108879548,
+      "lat": 35.7111946,
+      "lon": 51.4066757,
+      "fa": "ولیعصر جنوب",
+      "en": "South Valiasr",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "osm-6",
+    "check-6",
+    "area-7685397",
+    "area-12818896"
+  ],
+  "osmNodes": [
+    10760685494,
+    3853324399
+  ]
+}

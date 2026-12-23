@@ -1,0 +1,40 @@
+{
+  "id": "sattari",
+  "network": "tehran",
+  "fa": "شهید ستاری",
+  "en": "Shahid Sattari",
+  "aliases": [],
+  "lat": 35.7373208,
+  "lon": 51.319963,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13208293349,
+      "lat": 35.7375777,
+      "lon": 51.3199027,
+      "fa": "حکیم غرب",
+      "en": "Hakim West",
+      "accessibility": null
+    },
+    {
+      "node": 12167854848,
+      "lat": 35.7368871,
+      "lon": 51.3198866,
+      "fa": "حکیم شرق",
+      "en": "Hakim East",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-14964244"
+  ],
+  "osmNodes": [
+    10235224668
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "sharif",
+  "network": "tehran",
+  "fa": "دانشگاه شریف",
+  "en": "Daneshgah-e Sharif",
+  "aliases": [
+    "Sharif University"
+  ],
+  "lat": 35.7057728,
+  "lon": 51.3541752,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4560007208,
+      "lat": 35.7058975,
+      "lon": 51.354272,
+      "fa": "شمالی",
+      "en": "north",
+      "accessibility": null
+    },
+    {
+      "node": 2281972809,
+      "lat": 35.7057657,
+      "lon": 51.3537312,
+      "fa": "جنوبی",
+      "en": "south",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7682848"
+  ],
+  "osmNodes": [
+    864404756
+  ]
+}

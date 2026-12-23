@@ -1,0 +1,33 @@
+{
+  "id": "nabard",
+  "network": "tehran",
+  "fa": "نبرد",
+  "en": "Nabard",
+  "aliases": [],
+  "lat": 35.6915682,
+  "lon": 51.4773477,
+  "status": "open",
+  "opened": "2010-12-11",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13227820945,
+      "lat": 35.6916288,
+      "lon": 51.4776501,
+      "fa": "نبرد",
+      "en": "Nabard",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4",
+    "check-4",
+    "history",
+    "area-7645438"
+  ],
+  "osmNodes": [
+    2169732969
+  ]
+}

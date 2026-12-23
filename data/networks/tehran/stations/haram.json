@@ -1,0 +1,40 @@
+{
+  "id": "haram",
+  "network": "tehran",
+  "fa": "حرم مطهر امام خمینی",
+  "en": "Haram-e Motahar-e Imam Khomeini",
+  "aliases": [],
+  "lat": 35.5450963,
+  "lon": 51.3730092,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4607557528,
+      "lat": 35.5451978,
+      "lon": 51.3728184,
+      "fa": "غربی",
+      "en": "West",
+      "accessibility": null
+    },
+    {
+      "node": 5194776018,
+      "lat": 35.5449278,
+      "lon": 51.3732205,
+      "fa": "شرقی",
+      "en": "East",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7645338"
+  ],
+  "osmNodes": [
+    13380418857
+  ]
+}

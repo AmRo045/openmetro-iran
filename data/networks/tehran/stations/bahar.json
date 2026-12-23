@@ -1,0 +1,33 @@
+{
+  "id": "bahar",
+  "network": "tehran",
+  "fa": "بهار شیراز",
+  "en": "Bahar Shiraz",
+  "aliases": [],
+  "lat": 35.71564,
+  "lon": 51.4397861,
+  "status": "open",
+  "opened": "2024-03-16",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13426509302,
+      "lat": 35.7164092,
+      "lon": 51.4396,
+      "fa": "ورودی ایستگاه متروی بهار شیراز",
+      "en": "Bahar Shiraz Metro Station Entrance",
+      "accessibility": "no"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-17352851"
+  ],
+  "osmNodes": [
+    10759924012
+  ]
+}

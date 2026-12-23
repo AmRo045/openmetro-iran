@@ -1,0 +1,33 @@
+{
+  "id": "doulab",
+  "network": "tehran",
+  "fa": "چهل تن دولاب",
+  "en": "Chehel Tan-e Doulab",
+  "aliases": [],
+  "lat": 35.6679421,
+  "lon": 51.4623861,
+  "status": "open",
+  "opened": "2021-03-04",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13207646161,
+      "lat": 35.6678686,
+      "lon": 51.462454,
+      "fa": "آل آقا",
+      "en": "Al Agha",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-19698617"
+  ],
+  "osmNodes": [
+    3784645922
+  ]
+}

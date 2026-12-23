@@ -1,0 +1,32 @@
+{
+  "id": "dowlat-abad",
+  "network": "tehran",
+  "fa": "شهدای دولت‌آباد",
+  "en": "Shohada-ye Dowlat Abad",
+  "aliases": [],
+  "lat": 35.61866,
+  "lon": 51.4642056,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229844901,
+      "lat": 35.6186035,
+      "lon": 51.4640768,
+      "fa": "شهدای دولت آباد",
+      "en": "Shohadaye Dowlat Abad",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-9468294"
+  ],
+  "osmNodes": [
+    3815454692
+  ]
+}

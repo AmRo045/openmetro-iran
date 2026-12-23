@@ -1,0 +1,54 @@
+{
+  "id": "shademan",
+  "network": "tehran",
+  "fa": "شادمان",
+  "en": "Shademan",
+  "aliases": [
+    "Shadman"
+  ],
+  "lat": 35.7004369,
+  "lon": 51.3646624,
+  "status": "open",
+  "opened": null,
+  "accessibility": "no",
+  "entrances": [
+    {
+      "node": 4460126783,
+      "lat": 35.7006234,
+      "lon": 51.3645589,
+      "fa": "حسامی",
+      "en": "hesami",
+      "accessibility": null
+    },
+    {
+      "node": 4174120891,
+      "lat": 35.7005871,
+      "lon": 51.3638469,
+      "fa": "تیموری",
+      "en": "Teymouri",
+      "accessibility": "no"
+    },
+    {
+      "node": 10982033228,
+      "lat": 35.7000653,
+      "lon": 51.363958,
+      "fa": "آزادی",
+      "en": "azadi",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "osm-4",
+    "check-4",
+    "area-7673509",
+    "area-7673510"
+  ],
+  "osmNodes": [
+    5183625749,
+    654081655
+  ]
+}

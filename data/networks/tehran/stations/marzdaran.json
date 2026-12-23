@@ -1,0 +1,41 @@
+{
+  "id": "marzdaran",
+  "network": "tehran",
+  "fa": "مرزداران",
+  "en": "Marzdaran",
+  "aliases": [],
+  "lat": 35.7343535,
+  "lon": 51.35892,
+  "status": "open",
+  "opened": "2021-05-15",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229146928,
+      "lat": 35.7341389,
+      "lon": 51.3597724,
+      "fa": "تات",
+      "en": "Tat",
+      "accessibility": null
+    },
+    {
+      "node": 8906980008,
+      "lat": 35.7345863,
+      "lon": 51.3593647,
+      "fa": "سرسبز شمالی",
+      "en": "North Sarsabz",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-12933868"
+  ],
+  "osmNodes": [
+    3815456820
+  ]
+}

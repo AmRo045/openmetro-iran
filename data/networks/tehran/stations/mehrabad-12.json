@@ -1,0 +1,37 @@
+{
+  "id": "mehrabad-12",
+  "network": "tehran",
+  "fa": "فرودگاه مهرآباد، پایانه‌های ۱ و ۲",
+  "en": "Mehrabad Airport Terminals 1 & 2",
+  "aliases": [
+    "مهرآباد ۱ و ۲",
+    "Mehrabad 1 2",
+    "THR"
+  ],
+  "lat": 35.6931469,
+  "lon": 51.3250917,
+  "status": "open",
+  "opened": "2016-03-15",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4558200196,
+      "lat": 35.692142,
+      "lon": 51.3225685,
+      "fa": "فرودگاه مهرآباد ترمینال‌های ۱ و ۲",
+      "en": "Mehrabad Airport Terminals 1 & 2",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4a",
+    "check-4",
+    "history",
+    "area-7659323"
+  ],
+  "osmNodes": [
+    3930792665
+  ]
+}

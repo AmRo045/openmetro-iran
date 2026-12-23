@@ -1,0 +1,33 @@
+{
+  "id": "sohrevardi",
+  "network": "tehran",
+  "fa": "سهروردی",
+  "en": "Sohrevardi",
+  "aliases": [],
+  "lat": 35.7311282,
+  "lon": 51.4367691,
+  "status": "open",
+  "opened": "2016-08-08",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4473002178,
+      "lat": 35.7309791,
+      "lon": 51.4368491,
+      "fa": "سهروردی",
+      "en": "Sohrevardi",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "history",
+    "area-7685402"
+  ],
+  "osmNodes": [
+    14071134416
+  ]
+}

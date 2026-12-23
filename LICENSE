@@ -1,0 +1,14 @@
+APPLICATION SOURCE AND ORIGINAL DOCUMENTATION — OWNER DECISION PENDING
+
+MIT is the recommended license for original work in this repository. No
+application license has been granted by this draft. The owner should confirm
+copyright ownership and replace this notice with the approved grant before
+announcing an open-source release. See docs/MIT-PROPOSAL.txt.
+
+The following are outside the proposed grant:
+- The adapted OpenMetro network database and geographic exports are available
+  under ODbL 1.0. © OpenStreetMap contributors. See public/licenses/DATA.txt.
+- Third-party software, fonts and icons retain their respective licenses.
+  See public/licenses/ and docs/DATA-SOURCES-AND-LICENSING.md.
+- Historical material supplied separately with the delivery retains its
+  original rights. It must not be added without permission.

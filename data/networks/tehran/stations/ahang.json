@@ -1,0 +1,33 @@
+{
+  "id": "ahang",
+  "network": "tehran",
+  "fa": "آهنگ",
+  "en": "Ahang",
+  "aliases": [],
+  "lat": 35.669217,
+  "lon": 51.4722,
+  "status": "open",
+  "opened": "2021-03-16",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 9266851430,
+      "lat": 35.6693123,
+      "lon": 51.4737026,
+      "fa": "آهنگ",
+      "en": "Ahang",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-15912974"
+  ],
+  "osmNodes": [
+    3784648871
+  ]
+}

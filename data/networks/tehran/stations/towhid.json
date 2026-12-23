@@ -1,0 +1,44 @@
+{
+  "id": "towhid",
+  "network": "tehran",
+  "fa": "توحید",
+  "en": "Towhid",
+  "aliases": [],
+  "lat": 35.7006696,
+  "lon": 51.378258,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3439539465,
+      "lat": 35.7010749,
+      "lon": 51.3782116,
+      "fa": "توحید",
+      "en": "Tohid",
+      "accessibility": null
+    },
+    {
+      "node": 4219260482,
+      "lat": 35.7008798,
+      "lon": 51.378711,
+      "fa": "آزادی",
+      "en": "Azadi",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4",
+    "check-4",
+    "osm-7",
+    "check-7",
+    "area-7649028",
+    "area-13585766"
+  ],
+  "osmNodes": [
+    4452444057,
+    9360432983
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "kianshahr",
+  "network": "tehran",
+  "fa": "کیان‌شهر",
+  "en": "Kiyan Shahr",
+  "aliases": [],
+  "lat": 35.6330612,
+  "lon": 51.4486775,
+  "status": "open",
+  "opened": "2020-02-17",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 8273593825,
+      "lat": 35.6326811,
+      "lon": 51.4483483,
+      "fa": "کیان شهر",
+      "en": "Kiyan Shahr",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-12111802"
+  ],
+  "osmNodes": [
+    3853324444
+  ]
+}

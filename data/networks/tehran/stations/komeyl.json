@@ -1,0 +1,40 @@
+{
+  "id": "komeyl",
+  "network": "tehran",
+  "fa": "کمیل",
+  "en": "Komeyl",
+  "aliases": [],
+  "lat": 35.6813541,
+  "lon": 51.380049,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 8979969908,
+      "lat": 35.6804783,
+      "lon": 51.3799236,
+      "fa": "غربی",
+      "en": "west",
+      "accessibility": "limited"
+    },
+    {
+      "node": 8979969909,
+      "lat": 35.6807286,
+      "lon": 51.3804208,
+      "fa": "شرقی",
+      "en": "east",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "area-7682679"
+  ],
+  "osmNodes": [
+    3784648769
+  ]
+}

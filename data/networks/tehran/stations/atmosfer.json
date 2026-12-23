@@ -1,0 +1,33 @@
+{
+  "id": "atmosfer",
+  "network": "tehran",
+  "fa": "اتمسفر",
+  "en": "Atmosfer",
+  "aliases": [],
+  "lat": 35.7674621,
+  "lon": 51.0458545,
+  "status": "open",
+  "opened": "2006-11-13",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4841608963,
+      "lat": 35.7671019,
+      "lon": 51.0456393,
+      "fa": "اتمسفر",
+      "en": "Atmosfer",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-5",
+    "check-5",
+    "history",
+    "area-7643572"
+  ],
+  "osmNodes": [
+    234514733
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mirza-shirazi",
+  "network": "tehran",
+  "fa": "میرزای شیرازی",
+  "en": "Mirza-ye Shirazi",
+  "aliases": [],
+  "lat": 35.7281781,
+  "lon": 51.4169344,
+  "status": "open",
+  "opened": "2016-02-10",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4293301924,
+      "lat": 35.7279974,
+      "lon": 51.4175407,
+      "fa": "میرزای شیرازی",
+      "en": "Mirza-ye Shirazi",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "history",
+    "area-7685429"
+  ],
+  "osmNodes": [
+    2831259303
+  ]
+}

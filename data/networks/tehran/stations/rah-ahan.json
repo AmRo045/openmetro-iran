@@ -1,0 +1,43 @@
+{
+  "id": "rah-ahan",
+  "network": "tehran",
+  "fa": "راه آهن",
+  "en": "Rah Ahan",
+  "aliases": [
+    "Railway Station",
+    "Rah Ahan"
+  ],
+  "lat": 35.6595076,
+  "lon": 51.3977226,
+  "status": "open",
+  "opened": null,
+  "accessibility": "limited",
+  "entrances": [
+    {
+      "node": 5128085899,
+      "lat": 35.6597462,
+      "lon": 51.3974844,
+      "fa": "کارگر جنوبی",
+      "en": "Karegar South",
+      "accessibility": "yes"
+    },
+    {
+      "node": 13192458338,
+      "lat": 35.6586523,
+      "lon": 51.3983662,
+      "fa": "شوش شرقی",
+      "en": "Shoosh East",
+      "accessibility": "yes"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "area-7685426"
+  ],
+  "osmNodes": [
+    12457390950
+  ]
+}

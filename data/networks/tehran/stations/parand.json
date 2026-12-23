@@ -1,0 +1,33 @@
+{
+  "id": "parand",
+  "network": "tehran",
+  "fa": "شهر پرند",
+  "en": "Shahr-e Parand",
+  "aliases": [],
+  "lat": 35.4638433,
+  "lon": 50.9771474,
+  "status": "open",
+  "opened": "2023-11-30",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 11271512136,
+      "lat": 35.4643498,
+      "lon": 50.9767961,
+      "fa": "شهر پرند",
+      "en": "Shahr-e Parand",
+      "accessibility": "limited"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1a",
+    "check-1",
+    "history",
+    "area-16513677"
+  ],
+  "osmNodes": [
+    11271470415
+  ]
+}

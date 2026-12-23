@@ -1,0 +1,50 @@
+{
+  "id": "azadi",
+  "network": "tehran",
+  "fa": "میدان آزادی",
+  "en": "Meydan-e Azadi",
+  "aliases": [
+    "Azadi Square"
+  ],
+  "lat": 35.69975,
+  "lon": 51.3325863,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3870176576,
+      "lat": 35.7011852,
+      "lon": 51.333455,
+      "fa": "شمال غربی",
+      "en": "North West",
+      "accessibility": null
+    },
+    {
+      "node": 5211274175,
+      "lat": 35.6993314,
+      "lon": 51.3338788,
+      "fa": "لشگری جنوب",
+      "en": "Lashgari South",
+      "accessibility": null
+    },
+    {
+      "node": 6090395289,
+      "lat": 35.7002353,
+      "lon": 51.3326191,
+      "fa": "لشگری شمال",
+      "en": "Lashgari North",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4",
+    "check-4",
+    "area-7677559"
+  ],
+  "osmNodes": [
+    2169732950
+  ]
+}

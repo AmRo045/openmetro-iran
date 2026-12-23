@@ -1,0 +1,33 @@
+{
+  "id": "amirkabir",
+  "network": "tehran",
+  "fa": "امیرکبیر",
+  "en": "Amir Kabir",
+  "aliases": [],
+  "lat": 35.682447,
+  "lon": 51.4468296,
+  "status": "open",
+  "opened": "2020-12-17",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229680791,
+      "lat": 35.6823678,
+      "lon": 51.4469697,
+      "fa": "امیر کبیر",
+      "en": "Amir Kabir",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-12040388"
+  ],
+  "osmNodes": [
+    3815454729
+  ]
+}

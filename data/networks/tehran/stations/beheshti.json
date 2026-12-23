@@ -1,0 +1,52 @@
+{
+  "id": "beheshti",
+  "network": "tehran",
+  "fa": "شهید بهشتی",
+  "en": "Shahid Beheshti",
+  "aliases": [],
+  "lat": 35.7299624,
+  "lon": 51.426969,
+  "status": "open",
+  "opened": null,
+  "accessibility": "yes",
+  "entrances": [
+    {
+      "node": 13200383917,
+      "lat": 35.7300325,
+      "lon": 51.4268048,
+      "fa": "مفتح غرب",
+      "en": "Mosalla West",
+      "accessibility": null
+    },
+    {
+      "node": 4508494541,
+      "lat": 35.7299321,
+      "lon": 51.4274366,
+      "fa": "مفتح شرق",
+      "en": "Mofatteh East",
+      "accessibility": null
+    },
+    {
+      "node": 4508500046,
+      "lat": 35.7310237,
+      "lon": 51.4270131,
+      "fa": "مصلی",
+      "en": "Mosalla",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "osm-3",
+    "check-3",
+    "area-7679920",
+    "area-7679921"
+  ],
+  "osmNodes": [
+    13381123728,
+    5188238058
+  ]
+}

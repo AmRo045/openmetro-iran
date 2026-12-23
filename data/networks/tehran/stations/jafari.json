@@ -1,0 +1,33 @@
+{
+  "id": "jafari",
+  "network": "tehran",
+  "fa": "علامه جعفری",
+  "en": "Allameh Ja'fari",
+  "aliases": [],
+  "lat": 35.7316241,
+  "lon": 51.307472,
+  "status": "open",
+  "opened": "2023-05-01",
+  "accessibility": "no",
+  "entrances": [
+    {
+      "node": 10969076750,
+      "lat": 35.7310792,
+      "lon": 51.3072069,
+      "fa": "علامه جعفری",
+      "en": "Allameh Ja'fari",
+      "accessibility": "no"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4",
+    "check-4",
+    "history",
+    "area-15796007"
+  ],
+  "osmNodes": [
+    10860300370
+  ]
+}

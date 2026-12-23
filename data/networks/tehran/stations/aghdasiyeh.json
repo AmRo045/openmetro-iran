@@ -1,0 +1,33 @@
+{
+  "id": "aghdasiyeh",
+  "network": "tehran",
+  "fa": "اقدسیه",
+  "en": "Aghdasiyeh",
+  "aliases": [],
+  "lat": 35.8006991,
+  "lon": 51.4846199,
+  "status": "open",
+  "opened": "2021-05-15",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 9971428686,
+      "lat": 35.8004747,
+      "lon": 51.4839492,
+      "fa": "اقدسیه",
+      "en": "Aghdasiyeh",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "history",
+    "area-12721904"
+  ],
+  "osmNodes": [
+    3778861791
+  ]
+}

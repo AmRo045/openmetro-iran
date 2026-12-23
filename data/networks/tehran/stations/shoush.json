@@ -1,0 +1,40 @@
+{
+  "id": "shoush",
+  "network": "tehran",
+  "fa": "شوش",
+  "en": "Shoush",
+  "aliases": [],
+  "lat": 35.6573536,
+  "lon": 51.4142138,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13202948539,
+      "lat": 35.6568015,
+      "lon": 51.4143795,
+      "fa": "بوستان مادر",
+      "en": "Madar park",
+      "accessibility": null
+    },
+    {
+      "node": 2317957220,
+      "lat": 35.6575546,
+      "lon": 51.4142185,
+      "fa": "خیام",
+      "en": "Khayyam",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7683370"
+  ],
+  "osmNodes": [
+    13380425847
+  ]
+}

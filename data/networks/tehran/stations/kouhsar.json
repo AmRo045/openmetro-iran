@@ -1,0 +1,35 @@
+{
+  "id": "kouhsar",
+  "network": "tehran",
+  "fa": "شهید آرمان علی‌وردی (کوهسار)",
+  "en": "Shahid Arman Aliverdi (Kouhsar)",
+  "aliases": [
+    "کوهسار",
+    "Kouhsar"
+  ],
+  "lat": 35.7705739,
+  "lon": 51.2790369,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 11263536546,
+      "lat": 35.7707049,
+      "lon": 51.2791997,
+      "fa": "آرمان علی وردی",
+      "en": "Arman Aliverdi",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-16492078"
+  ],
+  "osmNodes": [
+    3853324357
+  ]
+}

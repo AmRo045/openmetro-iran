@@ -1,0 +1,34 @@
+{
+  "id": "azadi-stadium",
+  "network": "tehran",
+  "fa": "ورزشگاه آزادی",
+  "en": "Azadi Stadium",
+  "aliases": [
+    "Azadi Stadium"
+  ],
+  "lat": 35.7164762,
+  "lon": 51.2814626,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13115909964,
+      "lat": 35.717075,
+      "lon": 51.2837224,
+      "fa": "ورزشگاه آزادی",
+      "en": "Varzeshgah-e Azadi",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-5",
+    "check-5",
+    "area-7643575"
+  ],
+  "osmNodes": [
+    5604726884
+  ]
+}

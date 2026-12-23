@@ -1,0 +1,33 @@
+{
+  "id": "pirouzi",
+  "network": "tehran",
+  "fa": "پیروزی",
+  "en": "Pirouzi",
+  "aliases": [],
+  "lat": 35.690986,
+  "lon": 51.467861,
+  "status": "open",
+  "opened": "2012-01-09",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4447043734,
+      "lat": 35.6908955,
+      "lon": 51.4679657,
+      "fa": "پیروزی",
+      "en": "Piroozi",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4",
+    "check-4",
+    "history",
+    "area-7685433"
+  ],
+  "osmNodes": [
+    4544628125
+  ]
+}

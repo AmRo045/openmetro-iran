@@ -1,0 +1,42 @@
+{
+  "id": "5",
+  "number": 5,
+  "fa": "خط ۵",
+  "en": "Line 5",
+  "color": "#009756",
+  "referenceColor": "#008033",
+  "status": "open",
+  "services": [
+    {
+      "id": "5",
+      "status": "open",
+      "stations": [
+        "golshahr",
+        "mohammad-shahr",
+        "karaj",
+        "atmosfer",
+        "garmdarreh",
+        "vardavard",
+        "iran-khodro",
+        "chitgar",
+        "azadi-stadium",
+        "eram",
+        "sadeghiyeh"
+      ]
+    },
+    {
+      "id": "5a",
+      "status": "open",
+      "stations": [
+        "hashtgerd",
+        "fakhrizadeh",
+        "golshahr"
+      ],
+      "branchOf": "5"
+    }
+  ],
+  "sources": [
+    "check-5",
+    "osm-5"
+  ]
+}

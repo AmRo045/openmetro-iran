@@ -1,0 +1,32 @@
+{
+  "id": "zeynoddin",
+  "network": "tehran",
+  "fa": "شهید زین الدین",
+  "en": "Shahid Zeyn-e-ddin",
+  "aliases": [],
+  "lat": 35.7605766,
+  "lon": 51.4658777,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4038852944,
+      "lat": 35.760614,
+      "lon": 51.4654734,
+      "fa": "شهید زین الدین",
+      "en": "Shahid Zeyn-e-ddin",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "area-7685400"
+  ],
+  "osmNodes": [
+    4453205974
+  ]
+}

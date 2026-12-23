@@ -1,0 +1,33 @@
+{
+  "id": "ketab",
+  "network": "tehran",
+  "fa": "میدان کتاب",
+  "en": "Meydan-e Ketab",
+  "aliases": [],
+  "lat": 35.777281,
+  "lon": 51.3558412,
+  "status": "open",
+  "opened": "2023-10-10",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 11263799078,
+      "lat": 35.7771212,
+      "lon": 51.3563604,
+      "fa": "میدان کتاب",
+      "en": "Meydan-e Ketab",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-16492440"
+  ],
+  "osmNodes": [
+    3784648857
+  ]
+}

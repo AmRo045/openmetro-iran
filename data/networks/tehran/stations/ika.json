@@ -1,0 +1,45 @@
+{
+  "id": "ika",
+  "network": "tehran",
+  "fa": "فرودگاه امام خمینی",
+  "en": "Imam Khomeini Airport",
+  "aliases": [
+    "IKA",
+    "IKIA",
+    "فرودگاه بین المللی امام خمینی"
+  ],
+  "lat": 35.4078608,
+  "lon": 51.1544874,
+  "status": "open",
+  "opened": "2017-08-07",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 7747402610,
+      "lat": 35.4069602,
+      "lon": 51.154393,
+      "fa": "جنوبی",
+      "en": "Southern",
+      "accessibility": null
+    },
+    {
+      "node": 13203385610,
+      "lat": 35.4085517,
+      "lon": 51.1547094,
+      "fa": "شمالی",
+      "en": "Northern",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1a",
+    "check-1",
+    "history",
+    "area-7645341"
+  ],
+  "osmNodes": [
+    2367114843
+  ]
+}

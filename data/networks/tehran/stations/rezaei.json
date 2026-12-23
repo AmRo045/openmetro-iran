@@ -1,0 +1,33 @@
+{
+  "id": "rezaei",
+  "network": "tehran",
+  "fa": "شهید رضایی",
+  "en": "Shahid Rezaei",
+  "aliases": [],
+  "lat": 35.6518521,
+  "lon": 51.4446523,
+  "status": "open",
+  "opened": "2021-10-11",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229722069,
+      "lat": 35.6523991,
+      "lon": 51.4447957,
+      "fa": "شهید رضایی",
+      "en": "Shahid Rezaei",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-13341702"
+  ],
+  "osmNodes": [
+    9149513247
+  ]
+}

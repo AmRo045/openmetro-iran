@@ -1,0 +1,40 @@
+{
+  "id": "helal",
+  "network": "tehran",
+  "fa": "هلال احمر",
+  "en": "Helal Ahmar",
+  "aliases": [],
+  "lat": 35.6677915,
+  "lon": 51.3870914,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 6326965069,
+      "lat": 35.6679998,
+      "lon": 51.3875746,
+      "fa": "سرزعیم",
+      "en": "Sare Zaeeim",
+      "accessibility": null
+    },
+    {
+      "node": 13423300360,
+      "lat": 35.6678232,
+      "lon": 51.3867689,
+      "fa": null,
+      "en": "Sare Zaeeim",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "area-9588055"
+  ],
+  "osmNodes": [
+    14075125224
+  ]
+}

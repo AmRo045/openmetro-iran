@@ -1,0 +1,33 @@
+{
+  "id": "ghiyam",
+  "network": "tehran",
+  "fa": "میدان قیام",
+  "en": "Meydan-e Ghiyam",
+  "aliases": [],
+  "lat": 35.6697324,
+  "lon": 51.4364777,
+  "status": "open",
+  "opened": "2021-03-04",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 9025939363,
+      "lat": 35.669997,
+      "lon": 51.4373543,
+      "fa": "شمال شرقی",
+      "en": "northeast",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-13343891"
+  ],
+  "osmNodes": [
+    3784645934
+  ]
+}

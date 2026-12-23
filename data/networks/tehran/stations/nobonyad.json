@@ -1,0 +1,40 @@
+{
+  "id": "nobonyad",
+  "network": "tehran",
+  "fa": "نوبنیاد",
+  "en": "Nobonyad",
+  "aliases": [],
+  "lat": 35.7903188,
+  "lon": 51.479379,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4380416542,
+      "lat": 35.7907119,
+      "lon": 51.478666,
+      "fa": "شمالی",
+      "en": "North",
+      "accessibility": null
+    },
+    {
+      "node": 5758507227,
+      "lat": 35.7902291,
+      "lon": 51.478894,
+      "fa": "جنوبی",
+      "en": "South",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "area-7685401"
+  ],
+  "osmNodes": [
+    3778861790
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "sarbaz",
+  "network": "tehran",
+  "fa": "سرباز وطن",
+  "en": "Sarbaz-e Vatan",
+  "aliases": [
+    "سرباز"
+  ],
+  "lat": 35.709057,
+  "lon": 51.4429368,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13474982012,
+      "lat": 35.7090054,
+      "lon": 51.4431244,
+      "fa": "ورودی ایستگاه متروی سرباز وطن",
+      "en": "Sarbaz-e Vatan Metro Station Entrance",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "sarbaz",
+    "area-20127933"
+  ],
+  "osmNodes": [
+    13426509301
+  ]
+}

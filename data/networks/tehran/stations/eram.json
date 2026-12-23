@@ -1,0 +1,36 @@
+{
+  "id": "eram",
+  "network": "tehran",
+  "fa": "ارم سبز",
+  "en": "Eram-e Sabz",
+  "aliases": [],
+  "lat": 35.7188979,
+  "lon": 51.3055167,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 12330887623,
+      "lat": 35.7184975,
+      "lon": 51.3019367,
+      "fa": "شقایق جنوبی",
+      "en": "South Shaqayeq",
+      "accessibility": null
+    }
+  ],
+  "verification": "review",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4",
+    "check-4",
+    "osm-5",
+    "check-5",
+    "area-7643577",
+    "area-7643578"
+  ],
+  "osmNodes": [
+    5161529740,
+    5604726870
+  ]
+}

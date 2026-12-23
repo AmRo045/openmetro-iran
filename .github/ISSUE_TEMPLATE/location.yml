@@ -1,0 +1,24 @@
+name: "Incorrect location / مختصات"
+description: "Give the station ID, measured coordinates and whether they refer to a platform or entrance."
+title: "[location] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: "Context / مشخصات"
+      description: "Give the station ID, measured coordinates and whether they refer to a platform or entrance."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "Requested change / پیشنهاد"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence / منبع"
+      description: "Evidence URL, publication date and reusable source attribution. Remove personal details and private locations."
+    validations:
+      required: true

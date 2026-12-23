@@ -1,0 +1,40 @@
+{
+  "id": "shahrak-shariati",
+  "network": "tehran",
+  "fa": "شهرک شریعتی",
+  "en": "Shahrak-e Shariati",
+  "aliases": [],
+  "lat": 35.6442232,
+  "lon": 51.3685225,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 5097223596,
+      "lat": 35.6442717,
+      "lon": 51.3684454,
+      "fa": "شمالی",
+      "en": "North",
+      "accessibility": null
+    },
+    {
+      "node": 4225663390,
+      "lat": 35.6440798,
+      "lon": 51.3689988,
+      "fa": "جنوبی",
+      "en": "South",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "area-7683322"
+  ],
+  "osmNodes": [
+    3649760928
+  ]
+}

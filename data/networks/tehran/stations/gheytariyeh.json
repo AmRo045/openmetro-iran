@@ -1,0 +1,43 @@
+{
+  "id": "gheytariyeh",
+  "network": "tehran",
+  "fa": "قیطریه",
+  "en": "Gheytariyeh",
+  "aliases": [
+    "Gheitarieh",
+    "Gheitariyeh"
+  ],
+  "lat": 35.7934903,
+  "lon": 51.4347772,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 5207068055,
+      "lat": 35.7933092,
+      "lon": 51.435019,
+      "fa": "شمال شرقی",
+      "en": "Northeast",
+      "accessibility": null
+    },
+    {
+      "node": 13198401486,
+      "lat": 35.7923817,
+      "lon": 51.4353141,
+      "fa": "جنوب شرقی",
+      "en": "Southeast",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7685428"
+  ],
+  "osmNodes": [
+    13381264367
+  ]
+}

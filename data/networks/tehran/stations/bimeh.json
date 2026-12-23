@@ -1,0 +1,43 @@
+{
+  "id": "bimeh",
+  "network": "tehran",
+  "fa": "بیمه",
+  "en": "Bimeh",
+  "aliases": [],
+  "lat": 35.6995402,
+  "lon": 51.3221163,
+  "status": "open",
+  "opened": "2016-03-15",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4155885934,
+      "lat": 35.6997318,
+      "lon": 51.3201514,
+      "fa": "شمالی",
+      "en": "North",
+      "accessibility": "yes"
+    },
+    {
+      "node": 5211274170,
+      "lat": 35.6990443,
+      "lon": 51.320181,
+      "fa": "جنوبی",
+      "en": "South",
+      "accessibility": "limited"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4",
+    "check-4",
+    "osm-4a",
+    "history",
+    "area-7673389"
+  ],
+  "osmNodes": [
+    3930789262,
+    11417054145
+  ]
+}

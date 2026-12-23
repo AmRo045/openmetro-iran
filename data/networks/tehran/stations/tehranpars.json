@@ -1,0 +1,40 @@
+{
+  "id": "tehranpars",
+  "network": "tehran",
+  "fa": "تهرانپارس",
+  "en": "Tehranpars",
+  "aliases": [],
+  "lat": 35.730893,
+  "lon": 51.5318406,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 2299606195,
+      "lat": 35.7310099,
+      "lon": 51.5320426,
+      "fa": "شهید سلیمانی غرب",
+      "en": "West Shahid Soleimani",
+      "accessibility": null
+    },
+    {
+      "node": 2299606179,
+      "lat": 35.7307124,
+      "lon": 51.5319806,
+      "fa": "شهید سلیمانی شرق",
+      "en": "East Shahid Soleimani",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7645626"
+  ],
+  "osmNodes": [
+    660628921
+  ]
+}

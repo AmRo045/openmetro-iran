@@ -1,0 +1,42 @@
+{
+  "id": "sadi",
+  "network": "tehran",
+  "fa": "سعدی",
+  "en": "Saadi",
+  "aliases": [
+    "Saadi"
+  ],
+  "lat": 35.6933307,
+  "lon": 51.4245383,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13202656117,
+      "lat": 35.6933453,
+      "lon": 51.4246939,
+      "fa": "شرقی",
+      "en": "Eastern",
+      "accessibility": null
+    },
+    {
+      "node": 13202656116,
+      "lat": 35.6934074,
+      "lon": 51.4243224,
+      "fa": "غربی",
+      "en": "Western",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7685452"
+  ],
+  "osmNodes": [
+    13380785611
+  ]
+}

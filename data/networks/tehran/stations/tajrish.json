@@ -1,0 +1,41 @@
+{
+  "id": "tajrish",
+  "network": "tehran",
+  "fa": "تجریش",
+  "en": "Tajrish",
+  "aliases": [],
+  "lat": 35.804638,
+  "lon": 51.4336485,
+  "status": "open",
+  "opened": "2012-02-19",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3784895492,
+      "lat": 35.8047644,
+      "lon": 51.4333952,
+      "fa": "میدان قدس",
+      "en": "Qods Square",
+      "accessibility": null
+    },
+    {
+      "node": 6468302494,
+      "lat": 35.8042784,
+      "lon": 51.4343069,
+      "fa": "شهرداری",
+      "en": "Shahrdari",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "history",
+    "area-7683369"
+  ],
+  "osmNodes": [
+    13381264372
+  ]
+}

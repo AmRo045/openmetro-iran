@@ -1,0 +1,41 @@
+{
+  "id": "salamat",
+  "network": "tehran",
+  "fa": "مدافعان سلامت",
+  "en": "Modafean-e Salamat",
+  "aliases": [],
+  "lat": 35.7061214,
+  "lon": 51.3776859,
+  "status": "open",
+  "opened": "2021-06-17",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 9025939362,
+      "lat": 35.7063508,
+      "lon": 51.3778845,
+      "fa": "دانشکده پرستاری و مامایی",
+      "en": "Faculty of Nursing and Midwifery",
+      "accessibility": null
+    },
+    {
+      "node": 9366193868,
+      "lat": 35.706461,
+      "lon": 51.3773313,
+      "fa": "شمال غربی",
+      "en": "northwest",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-13343889"
+  ],
+  "osmNodes": [
+    10126282787
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "janbazan",
+  "network": "tehran",
+  "fa": "جانبازان",
+  "en": "Janbazan",
+  "aliases": [],
+  "lat": 35.733237,
+  "lon": 51.4841242,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4217385028,
+      "lat": 35.7333289,
+      "lon": 51.4845324,
+      "fa": "شهید مدنی جنوبی به شمالی",
+      "en": "shahid madani south to north",
+      "accessibility": null
+    },
+    {
+      "node": 4217383911,
+      "lat": 35.7330572,
+      "lon": 51.4836567,
+      "fa": "مهرانپور",
+      "en": "mehranpour",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7685439"
+  ],
+  "osmNodes": [
+    4674995987
+  ]
+}

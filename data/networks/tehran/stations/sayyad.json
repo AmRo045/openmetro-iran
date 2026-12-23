@@ -1,0 +1,33 @@
+{
+  "id": "sayyad",
+  "network": "tehran",
+  "fa": "شهید صیاد شیرازی",
+  "en": "Shahid Sayyad-e Shirazi",
+  "aliases": [],
+  "lat": 35.7355601,
+  "lon": 51.4583975,
+  "status": "open",
+  "opened": "2016-11-07",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13190291818,
+      "lat": 35.7347905,
+      "lon": 51.4592344,
+      "fa": "شهید صیاد شیرازی",
+      "en": "Shahid Sayyad-e Shirazi",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "history",
+    "area-7685403"
+  ],
+  "osmNodes": [
+    3778861786
+  ]
+}

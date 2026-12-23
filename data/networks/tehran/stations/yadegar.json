@@ -1,0 +1,40 @@
+{
+  "id": "yadegar",
+  "network": "tehran",
+  "fa": "یادگار امام",
+  "en": "Yadegar-e Emam",
+  "aliases": [],
+  "lat": 35.7347651,
+  "lon": 51.3460208,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229154715,
+      "lat": 35.73446,
+      "lon": 51.3469541,
+      "fa": "یادگار امام",
+      "en": "Yadegar-e Emam",
+      "accessibility": null
+    },
+    {
+      "node": 8479037451,
+      "lat": 35.7350043,
+      "lon": 51.3461306,
+      "fa": "مرزداران",
+      "en": "Marzdaran",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-12386192"
+  ],
+  "osmNodes": [
+    3815456823
+  ]
+}

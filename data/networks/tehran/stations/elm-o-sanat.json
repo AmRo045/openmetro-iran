@@ -1,0 +1,40 @@
+{
+  "id": "elm-o-sanat",
+  "network": "tehran",
+  "fa": "دانشگاه علم و صنعت",
+  "en": "Daneshgah-e Elm-o San'at",
+  "aliases": [],
+  "lat": 35.7344204,
+  "lon": 51.5049701,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3834418220,
+      "lat": 35.7346147,
+      "lon": 51.5050434,
+      "fa": "شرق به غرب",
+      "en": "east to west",
+      "accessibility": null
+    },
+    {
+      "node": 4307342671,
+      "lat": 35.7340344,
+      "lon": 51.5050174,
+      "fa": "غرب به شرق",
+      "en": "west to east",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7685455"
+  ],
+  "osmNodes": [
+    660628852
+  ]
+}

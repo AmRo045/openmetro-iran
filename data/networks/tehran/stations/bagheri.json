@@ -1,0 +1,40 @@
+{
+  "id": "bagheri",
+  "network": "tehran",
+  "fa": "شهیدان باقری",
+  "en": "Shahidan-e Bagheri",
+  "aliases": [],
+  "lat": 35.7328604,
+  "lon": 51.5168362,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3834386745,
+      "lat": 35.7326621,
+      "lon": 51.5165008,
+      "fa": "غرب به شرق",
+      "en": "West to East",
+      "accessibility": null
+    },
+    {
+      "node": 4672357739,
+      "lat": 35.7331887,
+      "lon": 51.516777,
+      "fa": "شرق به غرب",
+      "en": "East to West",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7645624"
+  ],
+  "osmNodes": [
+    14068031505
+  ]
+}

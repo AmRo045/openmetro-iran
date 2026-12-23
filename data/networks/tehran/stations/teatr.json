@@ -1,0 +1,96 @@
+{
+  "id": "teatr",
+  "network": "tehran",
+  "fa": "تئاتر شهر",
+  "en": "Teatr-e Shahr",
+  "aliases": [
+    "Theater City",
+    "Theatre",
+    "Theatr Shahr"
+  ],
+  "lat": 35.7013096,
+  "lon": 51.4052281,
+  "status": "open",
+  "opened": null,
+  "accessibility": "no",
+  "entrances": [
+    {
+      "node": 4443841290,
+      "lat": 35.7012267,
+      "lon": 51.404763,
+      "fa": "غربی",
+      "en": "West",
+      "accessibility": "no"
+    },
+    {
+      "node": 4443793550,
+      "lat": 35.7013578,
+      "lon": 51.4047494,
+      "fa": "شمال غربی",
+      "en": "North West",
+      "accessibility": "no"
+    },
+    {
+      "node": 4443793548,
+      "lat": 35.7016214,
+      "lon": 51.4051176,
+      "fa": "شمالی",
+      "en": "North",
+      "accessibility": "no"
+    },
+    {
+      "node": 4443793547,
+      "lat": 35.7013783,
+      "lon": 51.4054561,
+      "fa": "شمال شرقی",
+      "en": "North East",
+      "accessibility": "no"
+    },
+    {
+      "node": 4443793545,
+      "lat": 35.7012407,
+      "lon": 51.4055785,
+      "fa": "شرقی",
+      "en": "East",
+      "accessibility": "no"
+    },
+    {
+      "node": 2192231217,
+      "lat": 35.7010475,
+      "lon": 51.4054667,
+      "fa": "پارک دانشجو",
+      "en": "Daneshjoo Park",
+      "accessibility": "no"
+    },
+    {
+      "node": 4443793556,
+      "lat": 35.7008486,
+      "lon": 51.4051143,
+      "fa": "جنوبی",
+      "en": "South",
+      "accessibility": "no"
+    },
+    {
+      "node": 9033082250,
+      "lat": 35.7009894,
+      "lon": 51.4048155,
+      "fa": "جنوب غربی",
+      "en": "South West",
+      "accessibility": "no"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "osm-4",
+    "check-4",
+    "area-7645440",
+    "area-7645441"
+  ],
+  "osmNodes": [
+    2169732979,
+    5162910434
+  ]
+}

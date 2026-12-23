@@ -1,0 +1,40 @@
+{
+  "id": "palayeshgah",
+  "network": "tehran",
+  "fa": "پالایشگاه",
+  "en": "Palayeshgah",
+  "aliases": [],
+  "lat": 35.5599465,
+  "lon": 51.3993412,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13203121253,
+      "lat": 35.5596314,
+      "lon": 51.3995348,
+      "fa": "شرقی",
+      "en": "East",
+      "accessibility": null
+    },
+    {
+      "node": 5234402518,
+      "lat": 35.559754,
+      "lon": 51.3990953,
+      "fa": "غربی",
+      "en": "West",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7685458"
+  ],
+  "osmNodes": [
+    13380418856
+  ]
+}

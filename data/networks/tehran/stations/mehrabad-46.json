@@ -1,0 +1,37 @@
+{
+  "id": "mehrabad-46",
+  "network": "tehran",
+  "fa": "فرودگاه مهرآباد، پایانه‌های ۴ و ۶",
+  "en": "Mehrabad Airport Terminals 4 & 6",
+  "aliases": [
+    "مهرآباد ۴ و ۶",
+    "Mehrabad 4 6",
+    "THR"
+  ],
+  "lat": 35.6890555,
+  "lon": 51.3304429,
+  "status": "open",
+  "opened": "2016-03-15",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 11417054142,
+      "lat": 35.6885293,
+      "lon": 51.3312333,
+      "fa": "فرودگاه مهرآباد ترمینال‌های ۴ و ۶",
+      "en": "Mehrabad Airport Terminals 4 & 6",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-4a",
+    "check-4",
+    "history",
+    "area-7659322"
+  ],
+  "osmNodes": [
+    3930792260
+  ]
+}

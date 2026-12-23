@@ -1,0 +1,48 @@
+{
+  "id": "mosalla",
+  "network": "tehran",
+  "fa": "مصلی امام خمینی",
+  "en": "Mosalla-ye Emam Khomeini",
+  "aliases": [],
+  "lat": 35.7406906,
+  "lon": 51.4275807,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3212178802,
+      "lat": 35.740678,
+      "lon": 51.4271534,
+      "fa": "شمالی",
+      "en": "Northern",
+      "accessibility": null
+    },
+    {
+      "node": 3212178801,
+      "lat": 35.7401043,
+      "lon": 51.4271977,
+      "fa": "جنوب شرقی",
+      "en": "Southeast",
+      "accessibility": null
+    },
+    {
+      "node": 4467024499,
+      "lat": 35.7400704,
+      "lon": 51.4263662,
+      "fa": "جنوب غربی",
+      "en": "Southwest",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7685410"
+  ],
+  "osmNodes": [
+    13381123733
+  ]
+}

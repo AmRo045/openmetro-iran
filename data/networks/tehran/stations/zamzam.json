@@ -1,0 +1,40 @@
+{
+  "id": "zamzam",
+  "network": "tehran",
+  "fa": "زمزم",
+  "en": "Zamzam",
+  "aliases": [],
+  "lat": 35.6525617,
+  "lon": 51.3735926,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4174121392,
+      "lat": 35.6526956,
+      "lon": 51.3733745,
+      "fa": "شمالی",
+      "en": "North",
+      "accessibility": null
+    },
+    {
+      "node": 13197291142,
+      "lat": 35.6519283,
+      "lon": 51.3742536,
+      "fa": "جنوبی",
+      "en": "South",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "area-7682919"
+  ],
+  "osmNodes": [
+    5190555599
+  ]
+}

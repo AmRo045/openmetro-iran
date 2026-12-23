@@ -1,0 +1,35 @@
+{
+  "id": "aftab",
+  "network": "tehran",
+  "fa": "نمایشگاه شهر آفتاب",
+  "en": "Shahr-e Aftab",
+  "aliases": [
+    "نمایشگاه شهر آفتاب"
+  ],
+  "lat": 35.5397601,
+  "lon": 51.3492315,
+  "status": "open",
+  "opened": "2016-04-18",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4129914399,
+      "lat": 35.540087,
+      "lon": 51.3489354,
+      "fa": "شهر آفتاب",
+      "en": "Shahre Aftab",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1a",
+    "check-1",
+    "history",
+    "area-7679813"
+  ],
+  "osmNodes": [
+    5003695296
+  ]
+}

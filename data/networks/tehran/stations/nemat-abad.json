@@ -1,0 +1,41 @@
+{
+  "id": "nemat-abad",
+  "network": "tehran",
+  "fa": "نعمت آباد",
+  "en": "Ne'mat Abad",
+  "aliases": [],
+  "lat": 35.6337606,
+  "lon": 51.3472831,
+  "status": "open",
+  "opened": "2015-11-09",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4421782060,
+      "lat": 35.6339578,
+      "lon": 51.3467007,
+      "fa": "شمالی",
+      "en": "North",
+      "accessibility": "no"
+    },
+    {
+      "node": 4174126195,
+      "lat": 35.6335041,
+      "lon": 51.3475774,
+      "fa": "جنوبی",
+      "en": "South",
+      "accessibility": "no"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "history",
+    "area-7649048"
+  ],
+  "osmNodes": [
+    4453614390
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "haft-tir",
+  "network": "tehran",
+  "fa": "شهدای هفتم تیر",
+  "en": "Shohada-ye Haftom-e Tir",
+  "aliases": [
+    "Haft Tir",
+    "هفت تیر",
+    "۷ تیر",
+    "7 Tir"
+  ],
+  "lat": 35.7153961,
+  "lon": 51.426047,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4245940673,
+      "lat": 35.715661,
+      "lon": 51.4264321,
+      "fa": "شرقی",
+      "en": "Eastern",
+      "accessibility": null
+    },
+    {
+      "node": 4245940674,
+      "lat": 35.7152254,
+      "lon": 51.4254718,
+      "fa": "غربی",
+      "en": "Western",
+      "accessibility": null
+    },
+    {
+      "node": 8979941574,
+      "lat": 35.7160051,
+      "lon": 51.4260961,
+      "fa": "شمالی",
+      "en": "Northern",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "osm-6",
+    "check-6",
+    "area-11561233",
+    "area-15640836"
+  ],
+  "osmNodes": [
+    13381123723,
+    3815456757
+  ]
+}

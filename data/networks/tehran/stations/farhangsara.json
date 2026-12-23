@@ -1,0 +1,33 @@
+{
+  "id": "farhangsara",
+  "network": "tehran",
+  "fa": "فرهنگسرا",
+  "en": "Farhangsara",
+  "aliases": [],
+  "lat": 35.7298161,
+  "lon": 51.5470271,
+  "status": "open",
+  "opened": "2010-06-10",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 2299606138,
+      "lat": 35.729654,
+      "lon": 51.5469473,
+      "fa": "فرهنگسرا",
+      "en": "farhangsara",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "history",
+    "area-7645625"
+  ],
+  "osmNodes": [
+    2169691367
+  ]
+}

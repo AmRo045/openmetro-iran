@@ -1,0 +1,36 @@
+{
+  "id": "maryam",
+  "network": "tehran",
+  "fa": "مریم مقدس",
+  "en": "Maryam-e Moghaddas",
+  "aliases": [
+    "نجات اللهی",
+    "Nejatollahi"
+  ],
+  "lat": 35.7151526,
+  "lon": 51.4144293,
+  "status": "open",
+  "opened": "2025-11-29",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 9746864722,
+      "lat": 35.7154098,
+      "lon": 51.4147057,
+      "fa": "مریم مقدس",
+      "en": "Maryam-e Moghaddas",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-19714122"
+  ],
+  "osmNodes": [
+    3853324412
+  ]
+}

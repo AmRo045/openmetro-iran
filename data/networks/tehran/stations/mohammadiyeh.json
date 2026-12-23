@@ -1,0 +1,52 @@
+{
+  "id": "mohammadiyeh",
+  "network": "tehran",
+  "fa": "میدان محمدیه",
+  "en": "Meydan-e Mohammadiyeh",
+  "aliases": [],
+  "lat": 35.6678087,
+  "lon": 51.415782,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13202918233,
+      "lat": 35.6675298,
+      "lon": 51.417338,
+      "fa": "پورالله وردی",
+      "en": "Pourallah Verdi",
+      "accessibility": null
+    },
+    {
+      "node": 2317957434,
+      "lat": 35.668182,
+      "lon": 51.416374,
+      "fa": "میدان محمدیه شمال شرقی",
+      "en": "Mohammadieh Square Northeast",
+      "accessibility": null
+    },
+    {
+      "node": 2317957425,
+      "lat": 35.6671869,
+      "lon": 51.4152159,
+      "fa": "میدان محمدیه جنوب غربی",
+      "en": "Mohammadieh Square Southwest",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "osm-7",
+    "check-7",
+    "area-7680022",
+    "area-7680023"
+  ],
+  "osmNodes": [
+    13380779561,
+    5193453622
+  ]
+}

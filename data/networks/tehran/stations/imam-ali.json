@@ -1,0 +1,32 @@
+{
+  "id": "imam-ali",
+  "network": "tehran",
+  "fa": "دانشگاه امام علی",
+  "en": "Daneshgah-e Emam Ali",
+  "aliases": [],
+  "lat": 35.6874074,
+  "lon": 51.3990742,
+  "status": "open",
+  "opened": null,
+  "accessibility": "no",
+  "entrances": [
+    {
+      "node": 4174121494,
+      "lat": 35.6872,
+      "lon": 51.3991445,
+      "fa": "دانشگاه افسری امام علی",
+      "en": "Imam Ali Officers University",
+      "accessibility": "no"
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-2",
+    "check-2",
+    "area-7673508"
+  ],
+  "osmNodes": [
+    3778792864
+  ]
+}

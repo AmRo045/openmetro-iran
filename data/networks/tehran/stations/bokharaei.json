@@ -1,0 +1,32 @@
+{
+  "id": "bokharaei",
+  "network": "tehran",
+  "fa": "شهید بخارایی",
+  "en": "Shahid Bokharaei",
+  "aliases": [],
+  "lat": 35.6407131,
+  "lon": 51.4147551,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 4566502125,
+      "lat": 35.6405888,
+      "lon": 51.4151488,
+      "fa": "شهید بخارایی",
+      "en": "Shahid Bokharaei",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7683375"
+  ],
+  "osmNodes": [
+    13380425726
+  ]
+}

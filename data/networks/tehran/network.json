@@ -1,0 +1,924 @@
+{
+  "id": "tehran",
+  "fa": "تهران",
+  "en": "Tehran",
+  "checked": "2026-12-23",
+  "bounds": [
+    50.56,
+    35.25,
+    51.75,
+    36.1
+  ],
+  "sources": {
+    "history": {
+      "url": "https://urbanrail.net/as/ir/tehr/tehran.htm",
+      "title": "UrbanRail • chronology",
+      "checked": "2026-12-23"
+    },
+    "takhti": {
+      "url": "https://www.magiran.com/article/4681425",
+      "title": "Kayhan • Takhti opening",
+      "checked": "2026-12-23"
+    },
+    "sarbaz": {
+      "url": "https://nournews.ir/fa/news/268656/ایستگاه-متروی-سرباز-وطن-افتتاح",
+      "title": "NourNews • Sarbaz",
+      "checked": "2026-12-23"
+    },
+    "osm-1": {
+      "url": "https://www.openstreetmap.org/relation/19967673",
+      "title": "OSM r19967673 v9",
+      "checked": "2026-12-23"
+    },
+    "check-1": {
+      "url": "https://metto.ir/tehran/lines/1",
+      "title": "Metto • 1",
+      "checked": "2026-12-23"
+    },
+    "osm-1a": {
+      "url": "https://www.openstreetmap.org/relation/6151834",
+      "title": "OSM r6151834 v22",
+      "checked": "2026-12-23"
+    },
+    "osm-2": {
+      "url": "https://www.openstreetmap.org/relation/2431321",
+      "title": "OSM r2431321 v51",
+      "checked": "2026-12-23"
+    },
+    "check-2": {
+      "url": "https://metto.ir/tehran/lines/2",
+      "title": "Metto • 2",
+      "checked": "2026-12-23"
+    },
+    "osm-3": {
+      "url": "https://www.openstreetmap.org/relation/5366249",
+      "title": "OSM r5366249 v48",
+      "checked": "2026-12-23"
+    },
+    "check-3": {
+      "url": "https://metto.ir/tehran/lines/3",
+      "title": "Metto • 3",
+      "checked": "2026-12-23"
+    },
+    "osm-4": {
+      "url": "https://www.openstreetmap.org/relation/443307",
+      "title": "OSM r443307 v59",
+      "checked": "2026-12-23"
+    },
+    "check-4": {
+      "url": "https://metto.ir/tehran/lines/4",
+      "title": "Metto • 4",
+      "checked": "2026-12-23"
+    },
+    "osm-4a": {
+      "url": "https://www.openstreetmap.org/relation/7683584",
+      "title": "OSM r7683584 v6",
+      "checked": "2026-12-23"
+    },
+    "osm-5": {
+      "url": "https://www.openstreetmap.org/relation/443301",
+      "title": "OSM r443301 v82",
+      "checked": "2026-12-23"
+    },
+    "check-5": {
+      "url": "https://metto.ir/tehran/lines/5",
+      "title": "Metto • 5",
+      "checked": "2026-12-23"
+    },
+    "osm-6": {
+      "url": "https://www.openstreetmap.org/relation/5697303",
+      "title": "OSM r5697303 v58",
+      "checked": "2026-12-23"
+    },
+    "check-6": {
+      "url": "https://metto.ir/tehran/lines/6",
+      "title": "Metto • 6",
+      "checked": "2026-12-23"
+    },
+    "osm-7": {
+      "url": "https://www.openstreetmap.org/relation/7429356",
+      "title": "OSM r7429356 v46",
+      "checked": "2026-12-23"
+    },
+    "check-7": {
+      "url": "https://metto.ir/tehran/lines/7",
+      "title": "Metto • 7",
+      "checked": "2026-12-23"
+    },
+    "area-7643568": {
+      "title": "OSM • 7643568",
+      "url": "https://www.openstreetmap.org/relation/7643568",
+      "checked": "2026-12-23"
+    },
+    "area-7643569": {
+      "title": "OSM • 7643569",
+      "url": "https://www.openstreetmap.org/relation/7643569",
+      "checked": "2026-12-23"
+    },
+    "area-7643570": {
+      "title": "OSM • 7643570",
+      "url": "https://www.openstreetmap.org/relation/7643570",
+      "checked": "2026-12-23"
+    },
+    "area-7643571": {
+      "title": "OSM • 7643571",
+      "url": "https://www.openstreetmap.org/relation/7643571",
+      "checked": "2026-12-23"
+    },
+    "area-7643572": {
+      "title": "OSM • 7643572",
+      "url": "https://www.openstreetmap.org/relation/7643572",
+      "checked": "2026-12-23"
+    },
+    "area-7643573": {
+      "title": "OSM • 7643573",
+      "url": "https://www.openstreetmap.org/relation/7643573",
+      "checked": "2026-12-23"
+    },
+    "area-7643574": {
+      "title": "OSM • 7643574",
+      "url": "https://www.openstreetmap.org/relation/7643574",
+      "checked": "2026-12-23"
+    },
+    "area-7643575": {
+      "title": "OSM • 7643575",
+      "url": "https://www.openstreetmap.org/relation/7643575",
+      "checked": "2026-12-23"
+    },
+    "area-7643576": {
+      "title": "OSM • 7643576",
+      "url": "https://www.openstreetmap.org/relation/7643576",
+      "checked": "2026-12-23"
+    },
+    "area-7643577": {
+      "title": "OSM • 7643577",
+      "url": "https://www.openstreetmap.org/relation/7643577",
+      "checked": "2026-12-23"
+    },
+    "area-7643578": {
+      "title": "OSM • 7643578",
+      "url": "https://www.openstreetmap.org/relation/7643578",
+      "checked": "2026-12-23"
+    },
+    "area-7643579": {
+      "title": "OSM • 7643579",
+      "url": "https://www.openstreetmap.org/relation/7643579",
+      "checked": "2026-12-23"
+    },
+    "area-7643580": {
+      "title": "OSM • 7643580",
+      "url": "https://www.openstreetmap.org/relation/7643580",
+      "checked": "2026-12-23"
+    },
+    "area-7645336": {
+      "title": "OSM • 7645336",
+      "url": "https://www.openstreetmap.org/relation/7645336",
+      "checked": "2026-12-23"
+    },
+    "area-7645337": {
+      "title": "OSM • 7645337",
+      "url": "https://www.openstreetmap.org/relation/7645337",
+      "checked": "2026-12-23"
+    },
+    "area-7645338": {
+      "title": "OSM • 7645338",
+      "url": "https://www.openstreetmap.org/relation/7645338",
+      "checked": "2026-12-23"
+    },
+    "area-7645340": {
+      "title": "OSM • 7645340",
+      "url": "https://www.openstreetmap.org/relation/7645340",
+      "checked": "2026-12-23"
+    },
+    "area-7645341": {
+      "title": "OSM • 7645341",
+      "url": "https://www.openstreetmap.org/relation/7645341",
+      "checked": "2026-12-23"
+    },
+    "area-7645438": {
+      "title": "OSM • 7645438",
+      "url": "https://www.openstreetmap.org/relation/7645438",
+      "checked": "2026-12-23"
+    },
+    "area-7645439": {
+      "title": "OSM • 7645439",
+      "url": "https://www.openstreetmap.org/relation/7645439",
+      "checked": "2026-12-23"
+    },
+    "area-7645440": {
+      "title": "OSM • 7645440",
+      "url": "https://www.openstreetmap.org/relation/7645440",
+      "checked": "2026-12-23"
+    },
+    "area-7645441": {
+      "title": "OSM • 7645441",
+      "url": "https://www.openstreetmap.org/relation/7645441",
+      "checked": "2026-12-23"
+    },
+    "area-7645442": {
+      "title": "OSM • 7645442",
+      "url": "https://www.openstreetmap.org/relation/7645442",
+      "checked": "2026-12-23"
+    },
+    "area-7645443": {
+      "title": "OSM • 7645443",
+      "url": "https://www.openstreetmap.org/relation/7645443",
+      "checked": "2026-12-23"
+    },
+    "area-7645622": {
+      "title": "OSM • 7645622",
+      "url": "https://www.openstreetmap.org/relation/7645622",
+      "checked": "2026-12-23"
+    },
+    "area-7645623": {
+      "title": "OSM • 7645623",
+      "url": "https://www.openstreetmap.org/relation/7645623",
+      "checked": "2026-12-23"
+    },
+    "area-7645624": {
+      "title": "OSM • 7645624",
+      "url": "https://www.openstreetmap.org/relation/7645624",
+      "checked": "2026-12-23"
+    },
+    "area-7645625": {
+      "title": "OSM • 7645625",
+      "url": "https://www.openstreetmap.org/relation/7645625",
+      "checked": "2026-12-23"
+    },
+    "area-7645626": {
+      "title": "OSM • 7645626",
+      "url": "https://www.openstreetmap.org/relation/7645626",
+      "checked": "2026-12-23"
+    },
+    "area-7649028": {
+      "title": "OSM • 7649028",
+      "url": "https://www.openstreetmap.org/relation/7649028",
+      "checked": "2026-12-23"
+    },
+    "area-7649029": {
+      "title": "OSM • 7649029",
+      "url": "https://www.openstreetmap.org/relation/7649029",
+      "checked": "2026-12-23"
+    },
+    "area-7649030": {
+      "title": "OSM • 7649030",
+      "url": "https://www.openstreetmap.org/relation/7649030",
+      "checked": "2026-12-23"
+    },
+    "area-7649031": {
+      "title": "OSM • 7649031",
+      "url": "https://www.openstreetmap.org/relation/7649031",
+      "checked": "2026-12-23"
+    },
+    "area-7649047": {
+      "title": "OSM • 7649047",
+      "url": "https://www.openstreetmap.org/relation/7649047",
+      "checked": "2026-12-23"
+    },
+    "area-7649048": {
+      "title": "OSM • 7649048",
+      "url": "https://www.openstreetmap.org/relation/7649048",
+      "checked": "2026-12-23"
+    },
+    "area-7649049": {
+      "title": "OSM • 7649049",
+      "url": "https://www.openstreetmap.org/relation/7649049",
+      "checked": "2026-12-23"
+    },
+    "area-7659322": {
+      "title": "OSM • 7659322",
+      "url": "https://www.openstreetmap.org/relation/7659322",
+      "checked": "2026-12-23"
+    },
+    "area-7659323": {
+      "title": "OSM • 7659323",
+      "url": "https://www.openstreetmap.org/relation/7659323",
+      "checked": "2026-12-23"
+    },
+    "area-7664376": {
+      "title": "OSM • 7664376",
+      "url": "https://www.openstreetmap.org/relation/7664376",
+      "checked": "2026-12-23"
+    },
+    "area-7673356": {
+      "title": "OSM • 7673356",
+      "url": "https://www.openstreetmap.org/relation/7673356",
+      "checked": "2026-12-23"
+    },
+    "area-7673382": {
+      "title": "OSM • 7673382",
+      "url": "https://www.openstreetmap.org/relation/7673382",
+      "checked": "2026-12-23"
+    },
+    "area-7673389": {
+      "title": "OSM • 7673389",
+      "url": "https://www.openstreetmap.org/relation/7673389",
+      "checked": "2026-12-23"
+    },
+    "area-7673508": {
+      "title": "OSM • 7673508",
+      "url": "https://www.openstreetmap.org/relation/7673508",
+      "checked": "2026-12-23"
+    },
+    "area-7673509": {
+      "title": "OSM • 7673509",
+      "url": "https://www.openstreetmap.org/relation/7673509",
+      "checked": "2026-12-23"
+    },
+    "area-7673510": {
+      "title": "OSM • 7673510",
+      "url": "https://www.openstreetmap.org/relation/7673510",
+      "checked": "2026-12-23"
+    },
+    "area-7677559": {
+      "title": "OSM • 7677559",
+      "url": "https://www.openstreetmap.org/relation/7677559",
+      "checked": "2026-12-23"
+    },
+    "area-7677588": {
+      "title": "OSM • 7677588",
+      "url": "https://www.openstreetmap.org/relation/7677588",
+      "checked": "2026-12-23"
+    },
+    "area-7677589": {
+      "title": "OSM • 7677589",
+      "url": "https://www.openstreetmap.org/relation/7677589",
+      "checked": "2026-12-23"
+    },
+    "area-7679813": {
+      "title": "OSM • 7679813",
+      "url": "https://www.openstreetmap.org/relation/7679813",
+      "checked": "2026-12-23"
+    },
+    "area-7679920": {
+      "title": "OSM • 7679920",
+      "url": "https://www.openstreetmap.org/relation/7679920",
+      "checked": "2026-12-23"
+    },
+    "area-7679921": {
+      "title": "OSM • 7679921",
+      "url": "https://www.openstreetmap.org/relation/7679921",
+      "checked": "2026-12-23"
+    },
+    "area-7679928": {
+      "title": "OSM • 7679928",
+      "url": "https://www.openstreetmap.org/relation/7679928",
+      "checked": "2026-12-23"
+    },
+    "area-7679929": {
+      "title": "OSM • 7679929",
+      "url": "https://www.openstreetmap.org/relation/7679929",
+      "checked": "2026-12-23"
+    },
+    "area-7680016": {
+      "title": "OSM • 7680016",
+      "url": "https://www.openstreetmap.org/relation/7680016",
+      "checked": "2026-12-23"
+    },
+    "area-7680017": {
+      "title": "OSM • 7680017",
+      "url": "https://www.openstreetmap.org/relation/7680017",
+      "checked": "2026-12-23"
+    },
+    "area-7680022": {
+      "title": "OSM • 7680022",
+      "url": "https://www.openstreetmap.org/relation/7680022",
+      "checked": "2026-12-23"
+    },
+    "area-7680023": {
+      "title": "OSM • 7680023",
+      "url": "https://www.openstreetmap.org/relation/7680023",
+      "checked": "2026-12-23"
+    },
+    "area-7682678": {
+      "title": "OSM • 7682678",
+      "url": "https://www.openstreetmap.org/relation/7682678",
+      "checked": "2026-12-23"
+    },
+    "area-7682679": {
+      "title": "OSM • 7682679",
+      "url": "https://www.openstreetmap.org/relation/7682679",
+      "checked": "2026-12-23"
+    },
+    "area-7682680": {
+      "title": "OSM • 7682680",
+      "url": "https://www.openstreetmap.org/relation/7682680",
+      "checked": "2026-12-23"
+    },
+    "area-7682785": {
+      "title": "OSM • 7682785",
+      "url": "https://www.openstreetmap.org/relation/7682785",
+      "checked": "2026-12-23"
+    },
+    "area-7682848": {
+      "title": "OSM • 7682848",
+      "url": "https://www.openstreetmap.org/relation/7682848",
+      "checked": "2026-12-23"
+    },
+    "area-7682919": {
+      "title": "OSM • 7682919",
+      "url": "https://www.openstreetmap.org/relation/7682919",
+      "checked": "2026-12-23"
+    },
+    "area-7682921": {
+      "title": "OSM • 7682921",
+      "url": "https://www.openstreetmap.org/relation/7682921",
+      "checked": "2026-12-23"
+    },
+    "area-7683322": {
+      "title": "OSM • 7683322",
+      "url": "https://www.openstreetmap.org/relation/7683322",
+      "checked": "2026-12-23"
+    },
+    "area-7683369": {
+      "title": "OSM • 7683369",
+      "url": "https://www.openstreetmap.org/relation/7683369",
+      "checked": "2026-12-23"
+    },
+    "area-7683370": {
+      "title": "OSM • 7683370",
+      "url": "https://www.openstreetmap.org/relation/7683370",
+      "checked": "2026-12-23"
+    },
+    "area-7683375": {
+      "title": "OSM • 7683375",
+      "url": "https://www.openstreetmap.org/relation/7683375",
+      "checked": "2026-12-23"
+    },
+    "area-7683377": {
+      "title": "OSM • 7683377",
+      "url": "https://www.openstreetmap.org/relation/7683377",
+      "checked": "2026-12-23"
+    },
+    "area-7685397": {
+      "title": "OSM • 7685397",
+      "url": "https://www.openstreetmap.org/relation/7685397",
+      "checked": "2026-12-23"
+    },
+    "area-7685398": {
+      "title": "OSM • 7685398",
+      "url": "https://www.openstreetmap.org/relation/7685398",
+      "checked": "2026-12-23"
+    },
+    "area-7685399": {
+      "title": "OSM • 7685399",
+      "url": "https://www.openstreetmap.org/relation/7685399",
+      "checked": "2026-12-23"
+    },
+    "area-7685400": {
+      "title": "OSM • 7685400",
+      "url": "https://www.openstreetmap.org/relation/7685400",
+      "checked": "2026-12-23"
+    },
+    "area-7685401": {
+      "title": "OSM • 7685401",
+      "url": "https://www.openstreetmap.org/relation/7685401",
+      "checked": "2026-12-23"
+    },
+    "area-7685402": {
+      "title": "OSM • 7685402",
+      "url": "https://www.openstreetmap.org/relation/7685402",
+      "checked": "2026-12-23"
+    },
+    "area-7685403": {
+      "title": "OSM • 7685403",
+      "url": "https://www.openstreetmap.org/relation/7685403",
+      "checked": "2026-12-23"
+    },
+    "area-7685404": {
+      "title": "OSM • 7685404",
+      "url": "https://www.openstreetmap.org/relation/7685404",
+      "checked": "2026-12-23"
+    },
+    "area-7685405": {
+      "title": "OSM • 7685405",
+      "url": "https://www.openstreetmap.org/relation/7685405",
+      "checked": "2026-12-23"
+    },
+    "area-7685406": {
+      "title": "OSM • 7685406",
+      "url": "https://www.openstreetmap.org/relation/7685406",
+      "checked": "2026-12-23"
+    },
+    "area-7685407": {
+      "title": "OSM • 7685407",
+      "url": "https://www.openstreetmap.org/relation/7685407",
+      "checked": "2026-12-23"
+    },
+    "area-7685409": {
+      "title": "OSM • 7685409",
+      "url": "https://www.openstreetmap.org/relation/7685409",
+      "checked": "2026-12-23"
+    },
+    "area-7685410": {
+      "title": "OSM • 7685410",
+      "url": "https://www.openstreetmap.org/relation/7685410",
+      "checked": "2026-12-23"
+    },
+    "area-7685411": {
+      "title": "OSM • 7685411",
+      "url": "https://www.openstreetmap.org/relation/7685411",
+      "checked": "2026-12-23"
+    },
+    "area-7685412": {
+      "title": "OSM • 7685412",
+      "url": "https://www.openstreetmap.org/relation/7685412",
+      "checked": "2026-12-23"
+    },
+    "area-7685413": {
+      "title": "OSM • 7685413",
+      "url": "https://www.openstreetmap.org/relation/7685413",
+      "checked": "2026-12-23"
+    },
+    "area-7685414": {
+      "title": "OSM • 7685414",
+      "url": "https://www.openstreetmap.org/relation/7685414",
+      "checked": "2026-12-23"
+    },
+    "area-7685416": {
+      "title": "OSM • 7685416",
+      "url": "https://www.openstreetmap.org/relation/7685416",
+      "checked": "2026-12-23"
+    },
+    "area-7685417": {
+      "title": "OSM • 7685417",
+      "url": "https://www.openstreetmap.org/relation/7685417",
+      "checked": "2026-12-23"
+    },
+    "area-7685418": {
+      "title": "OSM • 7685418",
+      "url": "https://www.openstreetmap.org/relation/7685418",
+      "checked": "2026-12-23"
+    },
+    "area-7685420": {
+      "title": "OSM • 7685420",
+      "url": "https://www.openstreetmap.org/relation/7685420",
+      "checked": "2026-12-23"
+    },
+    "area-7685422": {
+      "title": "OSM • 7685422",
+      "url": "https://www.openstreetmap.org/relation/7685422",
+      "checked": "2026-12-23"
+    },
+    "area-7685425": {
+      "title": "OSM • 7685425",
+      "url": "https://www.openstreetmap.org/relation/7685425",
+      "checked": "2026-12-23"
+    },
+    "area-7685426": {
+      "title": "OSM • 7685426",
+      "url": "https://www.openstreetmap.org/relation/7685426",
+      "checked": "2026-12-23"
+    },
+    "area-7685427": {
+      "title": "OSM • 7685427",
+      "url": "https://www.openstreetmap.org/relation/7685427",
+      "checked": "2026-12-23"
+    },
+    "area-7685428": {
+      "title": "OSM • 7685428",
+      "url": "https://www.openstreetmap.org/relation/7685428",
+      "checked": "2026-12-23"
+    },
+    "area-7685429": {
+      "title": "OSM • 7685429",
+      "url": "https://www.openstreetmap.org/relation/7685429",
+      "checked": "2026-12-23"
+    },
+    "area-7685433": {
+      "title": "OSM • 7685433",
+      "url": "https://www.openstreetmap.org/relation/7685433",
+      "checked": "2026-12-23"
+    },
+    "area-7685436": {
+      "title": "OSM • 7685436",
+      "url": "https://www.openstreetmap.org/relation/7685436",
+      "checked": "2026-12-23"
+    },
+    "area-7685437": {
+      "title": "OSM • 7685437",
+      "url": "https://www.openstreetmap.org/relation/7685437",
+      "checked": "2026-12-23"
+    },
+    "area-7685438": {
+      "title": "OSM • 7685438",
+      "url": "https://www.openstreetmap.org/relation/7685438",
+      "checked": "2026-12-23"
+    },
+    "area-7685439": {
+      "title": "OSM • 7685439",
+      "url": "https://www.openstreetmap.org/relation/7685439",
+      "checked": "2026-12-23"
+    },
+    "area-7685440": {
+      "title": "OSM • 7685440",
+      "url": "https://www.openstreetmap.org/relation/7685440",
+      "checked": "2026-12-23"
+    },
+    "area-7685442": {
+      "title": "OSM • 7685442",
+      "url": "https://www.openstreetmap.org/relation/7685442",
+      "checked": "2026-12-23"
+    },
+    "area-7685443": {
+      "title": "OSM • 7685443",
+      "url": "https://www.openstreetmap.org/relation/7685443",
+      "checked": "2026-12-23"
+    },
+    "area-7685444": {
+      "title": "OSM • 7685444",
+      "url": "https://www.openstreetmap.org/relation/7685444",
+      "checked": "2026-12-23"
+    },
+    "area-7685445": {
+      "title": "OSM • 7685445",
+      "url": "https://www.openstreetmap.org/relation/7685445",
+      "checked": "2026-12-23"
+    },
+    "area-7685447": {
+      "title": "OSM • 7685447",
+      "url": "https://www.openstreetmap.org/relation/7685447",
+      "checked": "2026-12-23"
+    },
+    "area-7685450": {
+      "title": "OSM • 7685450",
+      "url": "https://www.openstreetmap.org/relation/7685450",
+      "checked": "2026-12-23"
+    },
+    "area-7685452": {
+      "title": "OSM • 7685452",
+      "url": "https://www.openstreetmap.org/relation/7685452",
+      "checked": "2026-12-23"
+    },
+    "area-7685453": {
+      "title": "OSM • 7685453",
+      "url": "https://www.openstreetmap.org/relation/7685453",
+      "checked": "2026-12-23"
+    },
+    "area-7685454": {
+      "title": "OSM • 7685454",
+      "url": "https://www.openstreetmap.org/relation/7685454",
+      "checked": "2026-12-23"
+    },
+    "area-7685455": {
+      "title": "OSM • 7685455",
+      "url": "https://www.openstreetmap.org/relation/7685455",
+      "checked": "2026-12-23"
+    },
+    "area-7685457": {
+      "title": "OSM • 7685457",
+      "url": "https://www.openstreetmap.org/relation/7685457",
+      "checked": "2026-12-23"
+    },
+    "area-7685458": {
+      "title": "OSM • 7685458",
+      "url": "https://www.openstreetmap.org/relation/7685458",
+      "checked": "2026-12-23"
+    },
+    "area-8493368": {
+      "title": "OSM • 8493368",
+      "url": "https://www.openstreetmap.org/relation/8493368",
+      "checked": "2026-12-23"
+    },
+    "area-9468293": {
+      "title": "OSM • 9468293",
+      "url": "https://www.openstreetmap.org/relation/9468293",
+      "checked": "2026-12-23"
+    },
+    "area-9468294": {
+      "title": "OSM • 9468294",
+      "url": "https://www.openstreetmap.org/relation/9468294",
+      "checked": "2026-12-23"
+    },
+    "area-9468297": {
+      "title": "OSM • 9468297",
+      "url": "https://www.openstreetmap.org/relation/9468297",
+      "checked": "2026-12-23"
+    },
+    "area-9588054": {
+      "title": "OSM • 9588054",
+      "url": "https://www.openstreetmap.org/relation/9588054",
+      "checked": "2026-12-23"
+    },
+    "area-9588055": {
+      "title": "OSM • 9588055",
+      "url": "https://www.openstreetmap.org/relation/9588055",
+      "checked": "2026-12-23"
+    },
+    "area-9874847": {
+      "title": "OSM • 9874847",
+      "url": "https://www.openstreetmap.org/relation/9874847",
+      "checked": "2026-12-23"
+    },
+    "area-11561233": {
+      "title": "OSM • 11561233",
+      "url": "https://www.openstreetmap.org/relation/11561233",
+      "checked": "2026-12-23"
+    },
+    "area-11697864": {
+      "title": "OSM • 11697864",
+      "url": "https://www.openstreetmap.org/relation/11697864",
+      "checked": "2026-12-23"
+    },
+    "area-11942360": {
+      "title": "OSM • 11942360",
+      "url": "https://www.openstreetmap.org/relation/11942360",
+      "checked": "2026-12-23"
+    },
+    "area-12040388": {
+      "title": "OSM • 12040388",
+      "url": "https://www.openstreetmap.org/relation/12040388",
+      "checked": "2026-12-23"
+    },
+    "area-12111802": {
+      "title": "OSM • 12111802",
+      "url": "https://www.openstreetmap.org/relation/12111802",
+      "checked": "2026-12-23"
+    },
+    "area-12386192": {
+      "title": "OSM • 12386192",
+      "url": "https://www.openstreetmap.org/relation/12386192",
+      "checked": "2026-12-23"
+    },
+    "area-12519507": {
+      "title": "OSM • 12519507",
+      "url": "https://www.openstreetmap.org/relation/12519507",
+      "checked": "2026-12-23"
+    },
+    "area-12721904": {
+      "title": "OSM • 12721904",
+      "url": "https://www.openstreetmap.org/relation/12721904",
+      "checked": "2026-12-23"
+    },
+    "area-12818896": {
+      "title": "OSM • 12818896",
+      "url": "https://www.openstreetmap.org/relation/12818896",
+      "checked": "2026-12-23"
+    },
+    "area-12818897": {
+      "title": "OSM • 12818897",
+      "url": "https://www.openstreetmap.org/relation/12818897",
+      "checked": "2026-12-23"
+    },
+    "area-12818898": {
+      "title": "OSM • 12818898",
+      "url": "https://www.openstreetmap.org/relation/12818898",
+      "checked": "2026-12-23"
+    },
+    "area-12933868": {
+      "title": "OSM • 12933868",
+      "url": "https://www.openstreetmap.org/relation/12933868",
+      "checked": "2026-12-23"
+    },
+    "area-13169327": {
+      "title": "OSM • 13169327",
+      "url": "https://www.openstreetmap.org/relation/13169327",
+      "checked": "2026-12-23"
+    },
+    "area-13341702": {
+      "title": "OSM • 13341702",
+      "url": "https://www.openstreetmap.org/relation/13341702",
+      "checked": "2026-12-23"
+    },
+    "area-13343889": {
+      "title": "OSM • 13343889",
+      "url": "https://www.openstreetmap.org/relation/13343889",
+      "checked": "2026-12-23"
+    },
+    "area-13343890": {
+      "title": "OSM • 13343890",
+      "url": "https://www.openstreetmap.org/relation/13343890",
+      "checked": "2026-12-23"
+    },
+    "area-13343891": {
+      "title": "OSM • 13343891",
+      "url": "https://www.openstreetmap.org/relation/13343891",
+      "checked": "2026-12-23"
+    },
+    "area-13585766": {
+      "title": "OSM • 13585766",
+      "url": "https://www.openstreetmap.org/relation/13585766",
+      "checked": "2026-12-23"
+    },
+    "area-14251983": {
+      "title": "OSM • 14251983",
+      "url": "https://www.openstreetmap.org/relation/14251983",
+      "checked": "2026-12-23"
+    },
+    "area-14964244": {
+      "title": "OSM • 14964244",
+      "url": "https://www.openstreetmap.org/relation/14964244",
+      "checked": "2026-12-23"
+    },
+    "area-15633847": {
+      "title": "OSM • 15633847",
+      "url": "https://www.openstreetmap.org/relation/15633847",
+      "checked": "2026-12-23"
+    },
+    "area-15640836": {
+      "title": "OSM • 15640836",
+      "url": "https://www.openstreetmap.org/relation/15640836",
+      "checked": "2026-12-23"
+    },
+    "area-15796007": {
+      "title": "OSM • 15796007",
+      "url": "https://www.openstreetmap.org/relation/15796007",
+      "checked": "2026-12-23"
+    },
+    "area-15796999": {
+      "title": "OSM • 15796999",
+      "url": "https://www.openstreetmap.org/relation/15796999",
+      "checked": "2026-12-23"
+    },
+    "area-15912974": {
+      "title": "OSM • 15912974",
+      "url": "https://www.openstreetmap.org/relation/15912974",
+      "checked": "2026-12-23"
+    },
+    "area-16492076": {
+      "title": "OSM • 16492076",
+      "url": "https://www.openstreetmap.org/relation/16492076",
+      "checked": "2026-12-23"
+    },
+    "area-16492077": {
+      "title": "OSM • 16492077",
+      "url": "https://www.openstreetmap.org/relation/16492077",
+      "checked": "2026-12-23"
+    },
+    "area-16492078": {
+      "title": "OSM • 16492078",
+      "url": "https://www.openstreetmap.org/relation/16492078",
+      "checked": "2026-12-23"
+    },
+    "area-16492440": {
+      "title": "OSM • 16492440",
+      "url": "https://www.openstreetmap.org/relation/16492440",
+      "checked": "2026-12-23"
+    },
+    "area-16513677": {
+      "title": "OSM • 16513677",
+      "url": "https://www.openstreetmap.org/relation/16513677",
+      "checked": "2026-12-23"
+    },
+    "area-17352773": {
+      "title": "OSM • 17352773",
+      "url": "https://www.openstreetmap.org/relation/17352773",
+      "checked": "2026-12-23"
+    },
+    "area-17352836": {
+      "title": "OSM • 17352836",
+      "url": "https://www.openstreetmap.org/relation/17352836",
+      "checked": "2026-12-23"
+    },
+    "area-17352851": {
+      "title": "OSM • 17352851",
+      "url": "https://www.openstreetmap.org/relation/17352851",
+      "checked": "2026-12-23"
+    },
+    "area-17353953": {
+      "title": "OSM • 17353953",
+      "url": "https://www.openstreetmap.org/relation/17353953",
+      "checked": "2026-12-23"
+    },
+    "area-18817798": {
+      "title": "OSM • 18817798",
+      "url": "https://www.openstreetmap.org/relation/18817798",
+      "checked": "2026-12-23"
+    },
+    "area-19698617": {
+      "title": "OSM • 19698617",
+      "url": "https://www.openstreetmap.org/relation/19698617",
+      "checked": "2026-12-23"
+    },
+    "area-19705590": {
+      "title": "OSM • 19705590",
+      "url": "https://www.openstreetmap.org/relation/19705590",
+      "checked": "2026-12-23"
+    },
+    "area-19714122": {
+      "title": "OSM • 19714122",
+      "url": "https://www.openstreetmap.org/relation/19714122",
+      "checked": "2026-12-23"
+    },
+    "area-19798578": {
+      "title": "OSM • 19798578",
+      "url": "https://www.openstreetmap.org/relation/19798578",
+      "checked": "2026-12-23"
+    },
+    "area-20039846": {
+      "title": "OSM • 20039846",
+      "url": "https://www.openstreetmap.org/relation/20039846",
+      "checked": "2026-12-23"
+    },
+    "area-20127933": {
+      "title": "OSM • 20127933",
+      "url": "https://www.openstreetmap.org/relation/20127933",
+      "checked": "2026-12-23"
+    },
+    "area-20671703": {
+      "title": "OSM • 20671703",
+      "url": "https://www.openstreetmap.org/relation/20671703",
+      "checked": "2026-12-23"
+    }
+  }
+}

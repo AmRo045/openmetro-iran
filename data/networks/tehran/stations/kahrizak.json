@@ -1,0 +1,33 @@
+{
+  "id": "kahrizak",
+  "network": "tehran",
+  "fa": "کهریزک",
+  "en": "Kahrizak",
+  "aliases": [],
+  "lat": 35.5217139,
+  "lon": 51.369143,
+  "status": "open",
+  "opened": "2011-07-21",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 5162855458,
+      "lat": 35.5217003,
+      "lon": 51.369085,
+      "fa": "کهریزک",
+      "en": "Kahrizak",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "history",
+    "area-7645337"
+  ],
+  "osmNodes": [
+    7056721168
+  ]
+}

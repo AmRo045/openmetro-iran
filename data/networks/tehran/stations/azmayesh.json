@@ -1,0 +1,33 @@
+{
+  "id": "azmayesh",
+  "network": "tehran",
+  "fa": "شهرک آزمایش",
+  "en": "Shahrak-e Azmayesh",
+  "aliases": [],
+  "lat": 35.7316901,
+  "lon": 51.3705088,
+  "status": "open",
+  "opened": "2021-06-17",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229504955,
+      "lat": 35.7316404,
+      "lon": 51.3715661,
+      "fa": "شهرک آزمایش",
+      "en": "Shahrak Azmayesh",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-19705590"
+  ],
+  "osmNodes": [
+    3815456806
+  ]
+}

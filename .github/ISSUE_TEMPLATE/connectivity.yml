@@ -1,0 +1,24 @@
+name: "Incorrect connectivity / ارتباط خطوط"
+description: "Explain the affected direction, service, transfer or missing connection."
+title: "[connectivity] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: "Context / مشخصات"
+      description: "Explain the affected direction, service, transfer or missing connection."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "Requested change / پیشنهاد"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence / منبع"
+      description: "Evidence URL, publication date and reusable source attribution. Remove personal details and private locations."
+    validations:
+      required: true

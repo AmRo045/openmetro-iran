@@ -1,0 +1,59 @@
+{
+  "id": "khordad",
+  "network": "tehran",
+  "fa": "پانزده خرداد",
+  "en": "Panzdah-e Khordad",
+  "aliases": [
+    "15 Khordad",
+    "۱۵ خرداد"
+  ],
+  "lat": 35.6782754,
+  "lon": 51.4172694,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13202803745,
+      "lat": 35.6781956,
+      "lon": 51.4175592,
+      "fa": "۱۵ خرداد شمالی",
+      "en": "15 Khordad Northern",
+      "accessibility": null
+    },
+    {
+      "node": 8507749864,
+      "lat": 35.6783006,
+      "lon": 51.4160729,
+      "fa": "حسینیه کربلایی‌ها",
+      "en": "Hoseinieh Karbalaeiha",
+      "accessibility": null
+    },
+    {
+      "node": 8614032470,
+      "lat": 35.6780139,
+      "lon": 51.4174884,
+      "fa": "۱۵ خرداد جنوبی",
+      "en": "15 Khordad Southern",
+      "accessibility": null
+    },
+    {
+      "node": 9105930293,
+      "lat": 35.6779303,
+      "lon": 51.4184896,
+      "fa": "پاساژ دلگشا",
+      "en": "Delgosha Mall",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7683377"
+  ],
+  "osmNodes": [
+    13380779588
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "khorasan",
+  "network": "tehran",
+  "fa": "میدان خراسان",
+  "en": "Meydan-e Khorasan",
+  "aliases": [],
+  "lat": 35.6653691,
+  "lon": 51.4456005,
+  "status": "open",
+  "opened": "2025-03-16",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13229706156,
+      "lat": 35.6640672,
+      "lon": 51.4452946,
+      "fa": "میدان خراسان",
+      "en": "Meydan-e Khorasan",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-18817798"
+  ],
+  "osmNodes": [
+    3815454724
+  ]
+}

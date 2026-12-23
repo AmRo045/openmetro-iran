@@ -1,0 +1,41 @@
+{
+  "id": "dadman",
+  "network": "tehran",
+  "fa": "شهید دادمان",
+  "en": "Shahid Dadman",
+  "aliases": [],
+  "lat": 35.7670778,
+  "lon": 51.3665384,
+  "status": "open",
+  "opened": "2023-03-18",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 10842009881,
+      "lat": 35.7671317,
+      "lon": 51.3661501,
+      "fa": "شمال غربی",
+      "en": "northwest",
+      "accessibility": null
+    },
+    {
+      "node": 11655780757,
+      "lat": 35.766442,
+      "lon": 51.3674306,
+      "fa": "جنوب شرقی",
+      "en": "southeast",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "history",
+    "area-15796999"
+  ],
+  "osmNodes": [
+    10746895094
+  ]
+}

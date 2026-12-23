@@ -1,0 +1,24 @@
+name: "Missing station / ایستگاه جدید"
+description: "Include names in both languages, coordinates, line, adjacent stops and operational status."
+title: "[missing] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: "Context / مشخصات"
+      description: "Include names in both languages, coordinates, line, adjacent stops and operational status."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "Requested change / پیشنهاد"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence / منبع"
+      description: "Evidence URL, publication date and reusable source attribution. Remove personal details and private locations."
+    validations:
+      required: true

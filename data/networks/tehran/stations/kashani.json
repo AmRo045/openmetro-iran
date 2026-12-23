@@ -1,0 +1,41 @@
+{
+  "id": "kashani",
+  "network": "tehran",
+  "fa": "آیت الله کاشانی",
+  "en": "Ayatollah Kashani",
+  "aliases": [],
+  "lat": 35.7414736,
+  "lon": 51.3008783,
+  "status": "open",
+  "opened": "2024-03-16",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 11737168945,
+      "lat": 35.7410456,
+      "lon": 51.3023598,
+      "fa": "شمالی",
+      "en": "Northern",
+      "accessibility": null
+    },
+    {
+      "node": 12401824830,
+      "lat": 35.7402239,
+      "lon": 51.3018481,
+      "fa": "جنوبی",
+      "en": "Southern",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "history",
+    "area-17352836"
+  ],
+  "osmNodes": [
+    3815456860
+  ]
+}

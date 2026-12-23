@@ -1,0 +1,35 @@
+{
+  "id": "takhti",
+  "network": "tehran",
+  "fa": "ورزشگاه تختی",
+  "en": "Varzeshgah-e Takhti",
+  "aliases": [
+    "Takhti Stadium"
+  ],
+  "lat": 35.6645008,
+  "lon": 51.5105881,
+  "status": "open",
+  "opened": "2026-05-12",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13817588095,
+      "lat": 35.6664427,
+      "lon": 51.5079978,
+      "fa": "ایستگاه مترو ورزشگاه تختی",
+      "en": "Varzeshgah-e Takhti metro station",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-7",
+    "check-7",
+    "takhti",
+    "area-20671703"
+  ],
+  "osmNodes": [
+    3784648869
+  ]
+}

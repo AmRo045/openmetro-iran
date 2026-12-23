@@ -1,0 +1,32 @@
+{
+  "id": "laleh",
+  "network": "tehran",
+  "fa": "بوستان لاله",
+  "en": "Boostan-e Laleh",
+  "aliases": [],
+  "lat": 35.708284,
+  "lon": 51.3952006,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 10746895092,
+      "lat": 35.7085883,
+      "lon": 51.3950759,
+      "fa": "بوستان لاله",
+      "en": "Laleh Park",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-6",
+    "check-6",
+    "area-12818898"
+  ],
+  "osmNodes": [
+    3853324397
+  ]
+}

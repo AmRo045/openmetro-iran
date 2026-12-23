@@ -1,0 +1,43 @@
+{
+  "id": "south-terminal",
+  "network": "tehran",
+  "fa": "پایانه جنوب",
+  "en": "South Terminal",
+  "aliases": [
+    "ترمینال جنوب",
+    "South Terminal"
+  ],
+  "lat": 35.6508513,
+  "lon": 51.4162591,
+  "status": "open",
+  "opened": null,
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 3689254136,
+      "lat": 35.6505655,
+      "lon": 51.4167668,
+      "fa": "عباسی",
+      "en": "Abbasi",
+      "accessibility": null
+    },
+    {
+      "node": 6463545147,
+      "lat": 35.6499456,
+      "lon": 51.4177665,
+      "fa": "پایانه مسافربری جنوب",
+      "en": "South Passenger Terminal",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-1",
+    "check-1",
+    "area-7685442"
+  ],
+  "osmNodes": [
+    13380425829
+  ]
+}

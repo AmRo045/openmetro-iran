@@ -1,0 +1,33 @@
+{
+  "id": "iran-khodro",
+  "network": "tehran",
+  "fa": "ایران خودرو",
+  "en": "Iran Khodro",
+  "aliases": [],
+  "lat": 35.7251569,
+  "lon": 51.196549,
+  "status": "open",
+  "opened": "2005-03-14",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 13115981916,
+      "lat": 35.7262623,
+      "lon": 51.196045,
+      "fa": "ایران خودرو",
+      "en": "Iran Khodro",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-5",
+    "check-5",
+    "history",
+    "area-7643576"
+  ],
+  "osmNodes": [
+    28972987
+  ]
+}

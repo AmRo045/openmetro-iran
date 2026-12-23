@@ -1,0 +1,33 @@
+{
+  "id": "heravi",
+  "network": "tehran",
+  "fa": "میدان هروی",
+  "en": "Meydan-e Heravi",
+  "aliases": [],
+  "lat": 35.7720416,
+  "lon": 51.4731866,
+  "status": "open",
+  "opened": "2017-02-04",
+  "accessibility": null,
+  "entrances": [
+    {
+      "node": 5068589664,
+      "lat": 35.7719451,
+      "lon": 51.4735475,
+      "fa": "میدان هروی",
+      "en": "Heravi Square",
+      "accessibility": null
+    }
+  ],
+  "verification": "cross-checked",
+  "checked": "2026-12-23",
+  "sources": [
+    "osm-3",
+    "check-3",
+    "history",
+    "area-7685399"
+  ],
+  "osmNodes": [
+    12457390951
+  ]
+}
